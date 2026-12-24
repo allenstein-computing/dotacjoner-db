@@ -1,0 +1,619 @@
+{
+ "arimr-i-13-4-2027-01-04": {
+  "who": [
+   "firmy",
+   "organizacje-spoleczne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "rolnictwo"
+  ],
+  "activity": [
+   "rolnictwo"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "book-institute-inne-tradycje": {
+  "who": [
+   "firmy",
+   "organizacje-spoleczne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "pozostale"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "closed-institutions-esa-bic-poland": {
+  "who": [
+   "firmy",
+   "zakladajacy-firme"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "badania",
+   "start"
+  ],
+  "activity": [],
+  "size": [
+   "micro",
+   "small",
+   "medium"
+  ],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "cppc-ferc0204ip0100526": {
+  "who": [
+   "wskazany"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "pozostale"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "eog-increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female": {
+  "who": [
+   "firmy"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "badania"
+  ],
+  "activity": [],
+  "size": [
+   "micro",
+   "medium"
+  ],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "eu-ft-cerv-2026-citizens-rem-gencrime-1": {
+  "who": [
+   "uczelnie-i-szkoly",
+   "organizacje-spoleczne",
+   "gminy-i-powiaty"
+  ],
+  "where": [
+   "ue"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "euroregions-beskidy-2027-01-08": {
+  "who": [
+   "organizacje-spoleczne",
+   "gminy-i-powiaty"
+  ],
+  "where": [
+   "śląskie",
+   "małopolskie"
+  ],
+  "topic": [
+   "turystyka"
+  ],
+  "activity": [
+   "turystyka",
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "fe-monthly-025574e192d2": {
+  "who": [
+   "wskazany"
+  ],
+  "where": [
+   "podkarpackie"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [
+   "pomoc-spoleczna"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "fe-regions-feds-02-01-iz-00-539-26": {
+  "who": [
+   "wskazany"
+  ],
+  "where": [
+   "dolnośląskie"
+  ],
+  "topic": [
+   "energia"
+  ],
+  "activity": [],
+  "size": [
+   "micro",
+   "small",
+   "medium",
+   "large"
+  ],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "fe-schedules-0659005e3e1d": {
+  "who": [
+   "instytucje"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "pozostale"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "fnp-blueocean": {
+  "who": [
+   "uczelnie-i-szkoly"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "badania"
+  ],
+  "activity": [
+   "nauka"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "foundations-amaltea-2": {
+  "who": [
+   "firmy"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "cyfryzacja"
+  ],
+  "activity": [
+   "informatyka"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "frse-eks-2027-projekty-wolontariatu-i-projekty-solidarnosci-2027-02-18": {
+  "who": [
+   "firmy",
+   "uczelnie-i-szkoly",
+   "organizacje-spoleczne",
+   "gminy-i-powiaty"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [
+   "edukacja"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "leader-1170555": {
+  "who": [
+   "organizacje-spoleczne",
+   "instytucje-kultury",
+   "koscioly"
+  ],
+  "where": [
+   "małopolskie"
+  ],
+  "topic": [
+   "srodowisko",
+   "turystyka"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "marshals-18135-ogłoszenie-piątego-otwartego-konkursu-ofert--2027-r-pn-„sport-bez-barier-w-łódzkiem”": {
+  "who": [
+   "organizacje-spoleczne"
+  ],
+  "where": [
+   "łódzkie"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "mkidn-badanie-polskich-strat-wojennych-2027": {
+  "who": [
+   "instytucje-kultury",
+   "organizacje-spoleczne",
+   "koscioly",
+   "uczelnie-i-szkoly"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "badania"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "mrpips-aktywny-dzienny-opiekun-w-gminie-2028": {
+  "who": [
+   "gminy-i-powiaty"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "msit-konkurs-programu-abc-ruchu-plywam-na-lata-2027-2029--na-rok-2027": {
+  "who": [
+   "organizacje-spoleczne",
+   "gminy-i-powiaty"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "national-offices-fundusz-koscielny-2027": {
+  "who": [
+   "koscioly"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "turystyka"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "nawa-nawa-preludium-bis-2-5-2022-01-03-4": {
+  "who": [
+   "osoby-prywatne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "badania"
+  ],
+  "activity": [
+   "nauka"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "ncbr-era4health-konkurs-iics4all-jtc9-2027": {
+  "who": [
+   "uczelnie-i-szkoly"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "zdrowie"
+  ],
+  "activity": [
+   "nauka"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "nck-rusza-nabor-wnioskow-o-dofinansowanie-w-ramach-programu-dom-kultury-edycja-2027": {
+  "who": [
+   "instytucje-kultury"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "turystyka"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "ncn-ohamr2027": {
+  "who": [
+   "uczelnie-i-szkoly"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "badania"
+  ],
+  "activity": [
+   "nauka"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "nfosigw-0-1-18-nc-ur-0-1-2026-mikroretencja-2026": {
+  "who": [
+   "osoby-prywatne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "srodowisko"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "nfosigw-programs-czyste-powietrze": {
+  "who": [
+   "osoby-prywatne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "energia",
+   "srodowisko"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "nimit-dyrygent-rezydent-startuje-nabor-wnioskow-na-sezon-artystyczny-2027-28": {
+  "who": [
+   "osoby-prywatne",
+   "instytucje-kultury"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "turystyka"
+  ],
+  "activity": [
+   "kultura"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "niw-fundusz-mlodziezowy-edycja-2027-2027-01-25": {
+  "who": [
+   "organizacje-spoleczne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "paih-pmt-5n-2027": {
+  "who": [
+   "firmy"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "eksport"
+  ],
+  "activity": [],
+  "size": [
+   "micro",
+   "small",
+   "medium"
+  ],
+  "support": [
+   "refundacja"
+  ]
+ },
+ "pfron-program-wyrownywania-roznic-miedzy-regionami-iii-w-2027-roku": {
+  "who": [
+   "gminy-i-powiaty",
+   "organizacje-spoleczne",
+   "uczelnie-i-szkoly"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "pup-calls-leczna-nabor-wnioskow-w-ramach-projektu-aktywizacja-zawodowa-dla-osob-bezrobotnych-w-powiecie-leczynskim-iv-realizowany-w-ramach-programu-fundusze-europejskie-dla-lubelskiego-wspolfinansowany-ze-srodkow-europejskiego-funduszu-spolecznego-plus-1": {
+  "who": [],
+  "where": [
+   "lubelskie"
+  ],
+  "topic": [
+   "praca",
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": []
+ },
+ "senior-ogloszenie-o-konkursie-priorytet-i---asy-2027-2028": {
+  "who": [
+   "organizacje-spoleczne"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "visegrad-strategic-grants-apply": {
+  "who": [
+   "organizacje-spoleczne",
+   "gminy-i-powiaty",
+   "uczelnie-i-szkoly",
+   "instytucje-kultury"
+  ],
+  "where": [
+   "polska"
+  ],
+  "topic": [
+   "spoleczenstwo"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "wfosigw-kujawsko-pomorskie-mikroretencja-2026-ciagly": {
+  "who": [
+   "osoby-prywatne"
+  ],
+  "where": [
+   "kujawsko-pomorskie"
+  ],
+  "topic": [
+   "srodowisko"
+  ],
+  "activity": [],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ },
+ "wod2021-fedr-03-01-iw-09-009-26": {
+  "who": [
+   "gminy-i-powiaty"
+  ],
+  "where": [
+   "pomorskie"
+  ],
+  "topic": [
+   "rolnictwo"
+  ],
+  "activity": [
+   "rolnictwo"
+  ],
+  "size": [],
+  "support": [
+   "dotacja"
+  ]
+ }
+}

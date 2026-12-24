@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "arimr",
+  "name": "Agencja Restrukturyzacji i Modernizacji Rolnictwa",
+  "short": "ARiMR",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Poleczki 33, 02-822 Warszawa",
+  "website": "https://www.gov.pl/web/arimr",
+  "contact_url": "https://www.gov.pl/web/arimr/kontakt",
+  "emails": [
+   {
+    "address": "info@arimr.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 595 06 11",
+    "for": "kontakt ogólny"
+   },
+   {
+    "number": "+48 800 380 084",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/AgencjaRestrukturyzacjiiModernizacjiRolnictwa/",
+   "linkedin": "https://www.linkedin.com/company/arimr",
+   "x": "https://x.com/ARiMR_GOV_PL",
+   "youtube": "https://www.youtube.com/channel/UC6AlvFC1JmvUFgS3zUun_BQ",
+   "instagram": null
+  },
+  "source_url": "https://www.gov.pl/web/arimr/kontakt",
+  "fetched_at": "2026-12-22T15:44:02Z",
+  "names": [
+   "ARiMR",
+   "Agencja Restrukturyzacji i Modernizacji Rolnictwa"
+  ]
+ },
+ {
+  "id": "cppc",
+  "name": "Centrum Projektów Polska Cyfrowa",
+  "short": "CPPC",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Spokojna 13a, 01-044 Warszawa",
+  "website": "https://www.gov.pl/web/cppc",
+  "contact_url": "https://www.gov.pl/web/cppc/kontakt",
+  "emails": [
+   {
+    "address": "cppc@cppc.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 315 23 40",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/cppc.gov",
+   "linkedin": "https://pl.linkedin.com/company/centrum-projekt%C3%B3w-polska-cyfrowa",
+   "x": "https://twitter.com/cppc_gov",
+   "youtube": "https://www.youtube.com/channel/UCYUugpnhBPURNSPddhN6qsQ",
+   "instagram": null
+  },
+  "source_url": "https://www.gov.pl/web/cppc/kontakt",
+  "fetched_at": "2026-12-22T15:44:02Z",
+  "names": [
+   "CPPC",
+   "Centrum Projektów Polska Cyfrowa"
+  ]
+ },
+ {
+  "id": "mfipr",
+  "name": "Ministerstwo Funduszy i Polityki Regionalnej",
+  "short": "MFiPR",
+  "kind": "ministerstwo",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Wspólna 2/4, 00-926 Warszawa",
+  "website": "https://www.gov.pl/web/fundusze-regiony",
+  "contact_url": "https://www.gov.pl/web/fundusze-regiony/kontakt",
+  "emails": [
+   {
+    "address": "kancelaria@mfipr.gov.pl",
+    "for": "kontakt ogólny"
+   },
+   {
+    "address": "punktinformacyjny@cpe.gov.pl",
+    "for": "Centralny Punkt Informacyjny Funduszy Europejskich"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 222 500 130",
+    "for": "kontakt ogólny"
+   },
+   {
+    "number": "+48 22 626 06 32",
+    "for": "Centralny Punkt Informacyjny Funduszy Europejskich"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/MinisterstwoFunduszyiPolitykiRegionalnej/",
+   "linkedin": "https://www.linkedin.com/company/ministerstwo-funduszy-i-polityki-regionalnej-pl/",
+   "x": "https://twitter.com/MFIPR_GOV_PL",
+   "youtube": "https://www.youtube.com/channel/UCcp_wcn_LMcdtrGi5-Ku9Iw",
+   "instagram": "https://www.instagram.com/ministerstwo_funduszy/"
+  },
+  "source_url": "https://www.gov.pl/web/fundusze-regiony/kontakt",
+  "fetched_at": "2026-12-22T15:44:03Z",
+  "names": [
+   "Ministerstwo Funduszy i Polityki Regionalnej",
+   "Ministerstwo Funduszy i Polityki Regionalnej/ Instytucja Zarządzająca FERC 2021-2027"
+  ]
+ },
+ {
+  "id": "mkidn",
+  "name": "Ministerstwo Kultury i Dziedzictwa Narodowego",
+  "short": "MKiDN",
+  "kind": "ministerstwo",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Krakowskie Przedmieście 15, 00-071 Warszawa",
+  "website": "https://www.gov.pl/web/kultura",
+  "contact_url": "https://www.gov.pl/web/kultura/kontakt",
+  "emails": [
+   {
+    "address": "esp@kultura.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 421 01 00",
+    "for": "Infolinia"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/MinisterstwoKulturyiDziedzictwaNarodowego",
+   "linkedin": "https://pl.linkedin.com/company/ministerstwo-kultury-dziedzictwa-narodowego",
+   "x": "https://twitter.com/kultura_gov_pl",
+   "youtube": "https://www.youtube.com/user/MKGOVPL",
+   "instagram": "https://www.instagram.com/kultura_gov_pl/"
+  },
+  "source_url": "https://www.gov.pl/web/kultura/kontakt",
+  "fetched_at": "2026-12-22T15:43:59Z",
+  "names": [
+   "Ministerstwo Kultury i Dziedzictwa Narodowego"
+  ]
+ },
+ {
+  "id": "mrpips",
+  "name": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
+  "short": "MRPiPS",
+  "kind": "ministerstwo",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Nowogrodzka 1/3/5, 00-513 Warszawa",
+  "website": "https://www.gov.pl/web/rodzina",
+  "contact_url": "https://www.gov.pl/web/rodzina/kontakt",
+  "emails": [
+   {
+    "address": "info@mrpips.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 222 500 108",
+    "for": "Infolinia dla Obywatela"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/mrpipsRP/",
+   "linkedin": "https://www.linkedin.com/company/ministerstwo-rodziny-pracy-i-polityki-spolecznej/",
+   "x": "https://twitter.com/MRPiPS_GOV__PL",
+   "youtube": "https://www.youtube.com/channel/UCSV0n6mgNf0eJz4MMsep9LQ",
+   "instagram": "https://www.instagram.com/mrpips_gov_pl/"
+  },
+  "source_url": "https://www.gov.pl/web/rodzina/kontakt",
+  "fetched_at": "2026-12-22T15:44:03Z",
+  "names": [
+   "MRPiPS / PUP",
+   "Ministerstwo Rodziny, Pracy i Polityki Społecznej"
+  ]
+ },
+ {
+  "id": "msit",
+  "name": "Ministerstwo Sportu i Turystyki",
+  "short": "MSiT",
+  "kind": "ministerstwo",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Senatorska 14, 00-082 Warszawa",
+  "website": "https://www.gov.pl/web/sport",
+  "contact_url": "https://www.gov.pl/web/sport/kontakt",
+  "emails": [
+   {
+    "address": "kontakt@msit.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 266 32 64",
+    "for": "kontakt ogólny"
+   },
+   {
+    "number": "+48 222 500 115",
+    "for": "Informacja dla Obywatela"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/MinisterstwoSportuiTurystyki",
+   "linkedin": "https://www.linkedin.com/company/msitur/",
+   "x": "https://twitter.com/SPORT_GOV_PL",
+   "youtube": "https://www.youtube.com/channel/UCuJnCVxBPnfRLhzu490AJZA",
+   "instagram": "https://www.instagram.com/ministerstwo_sportuiturystyki/"
+  },
+  "source_url": "https://www.gov.pl/web/sport/kontakt",
+  "fetched_at": "2026-12-22T15:44:07Z",
+  "names": [
+   "Ministerstwo Sportu i Turystyki"
+  ]
+ },
+ {
+  "id": "ncbr",
+  "name": "Narodowe Centrum Badań i Rozwoju",
+  "short": "NCBR",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Chmielna 69, 00-801 Warszawa",
+  "website": "https://www.gov.pl/web/ncbr",
+  "contact_url": "https://www.gov.pl/web/ncbr/kontakt",
+  "emails": [
+   {
+    "address": "info@ncbr.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [],
+  "social": {
+   "facebook": "https://www.facebook.com/NCBiR",
+   "linkedin": "https://www.linkedin.com/company/6387006",
+   "x": "https://twitter.com/NCBR_pl",
+   "youtube": "https://www.youtube.com/user/NCBRnews",
+   "instagram": null
+  },
+  "source_url": "https://www.gov.pl/web/ncbr/kontakt",
+  "fetched_at": "2026-12-22T15:44:13Z",
+  "names": [
+   "NCBR",
+   "Narodowe Centrum Badań i Rozwoju"
+  ]
+ },
+ {
+  "id": "nck",
+  "name": "Narodowe Centrum Kultury",
+  "short": "NCK",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Płocka 13, 01-231 Warszawa",
+  "website": "https://nck.pl/",
+  "contact_url": "https://nck.pl/instytucja/kontakt",
+  "emails": [],
+  "phones": [
+   {
+    "number": "+48 22 486 41 00",
+    "for": "Recepcja"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/NarodoweCentrumKultury/",
+   "linkedin": "https://www.linkedin.com/company/narodowe-centrum-kultury/",
+   "x": null,
+   "youtube": "https://www.youtube.com/channel/UCPus83mQVcn9uR9MF9nZtSQ",
+   "instagram": "https://www.instagram.com/nckultury/"
+  },
+  "source_url": "https://nck.pl/instytucja/kontakt",
+  "fetched_at": "2026-12-22T15:46:04Z",
+  "names": [
+   "Narodowe Centrum Kultury"
+  ]
+ },
+ {
+  "id": "ncn",
+  "name": "Narodowe Centrum Nauki",
+  "short": "NCN",
+  "kind": "agencja",
+  "voivodeship": "małopolskie",
+  "city": "Kraków",
+  "address": "ul. Twardowskiego 16, 30-312 Kraków",
+  "website": "https://www.ncn.gov.pl/",
+  "contact_url": "https://www.ncn.gov.pl/o-ncn/kontakt",
+  "emails": [
+   {
+    "address": "informacja@ncn.gov.pl",
+    "for": "Informacja dla wnioskodawców"
+   }
+  ],
+  "phones": [],
+  "social": {
+   "facebook": "https://www.facebook.com/NarodoweCentrumNauki",
+   "linkedin": "https://www.linkedin.com/company/national-science-centre-poland",
+   "x": "https://twitter.com/NCN_PL",
+   "youtube": "https://www.youtube.com/user/ncngovpl",
+   "instagram": "https://www.instagram.com/ncn_gov_pl/"
+  },
+  "source_url": "https://www.ncn.gov.pl/o-ncn/kontakt",
+  "fetched_at": "2026-12-22T15:44:41Z",
+  "names": [
+   "Narodowe Centrum Nauki"
+  ]
+ },
+ {
+  "id": "nawa",
+  "name": "Narodowa Agencja Wymiany Akademickiej",
+  "short": "NAWA",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Polna 40, 00-635 Warszawa",
+  "website": "https://nawa.gov.pl/",
+  "contact_url": "https://nawa.gov.pl/kontakt",
+  "emails": [],
+  "phones": [
+   {
+    "number": "+48 22 390 35 00",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://facebook.com/nawa.narodowaagencjawymianyakademickiej",
+   "linkedin": "https://www.linkedin.com/company/27162556/",
+   "x": "https://x.com/nawapoland",
+   "youtube": "https://www.youtube.com/channel/UCAxhguAgyVxqMDQNpb7sbyw",
+   "instagram": null
+  },
+  "source_url": "https://nawa.gov.pl/kontakt",
+  "fetched_at": "2026-12-22T15:47:35Z",
+  "names": [
+   "Narodowa Agencja Wymiany Akademickiej"
+  ]
+ },
+ {
+  "id": "nfosigw",
+  "name": "Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej",
+  "short": "NFOŚiGW",
+  "kind": "fundusz-srodowiska",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Pańska 97, 00-834 Warszawa",
+  "website": "https://www.gov.pl/web/nfosigw",
+  "contact_url": "https://www.gov.pl/web/nfosigw/kontakt",
+  "emails": [
+   {
+    "address": "fundusz@nfosigw.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 459 59 13",
+    "for": "Wydział Beneficjenta Indywidualnego"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/NarodowyFunduszOchronySrodowiskaiGospodarkiWodnej/",
+   "linkedin": "https://www.linkedin.com/company/nfosigw/",
+   "x": "https://twitter.com/NFOSiGW",
+   "youtube": "https://www.youtube.com/user/nfosigw",
+   "instagram": "https://www.instagram.com/nfosigw/"
+  },
+  "source_url": "https://www.gov.pl/web/nfosigw/kontakt",
+  "fetched_at": "2026-12-22T15:44:25Z",
+  "names": [
+   "MKiŚ / NFOŚiGW",
+   "NFOŚiGW",
+   "Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej",
+   "Narodowy Fundusz Ochrony Środowiska i Gospodarki wodnej"
+  ]
+ },
+ {
+  "id": "parp",
+  "name": "Polska Agencja Rozwoju Przedsiębiorczości",
+  "short": "PARP",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Pańska 81/83, 00-834 Warszawa",
+  "website": "https://www.parp.gov.pl/",
+  "contact_url": "https://www.parp.gov.pl/kontakt",
+  "emails": [
+   {
+    "address": "biuro@parp.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 432 80 80",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": null,
+   "linkedin": null,
+   "x": null,
+   "youtube": null,
+   "instagram": null
+  },
+  "source_url": "https://www.gov.pl/web/bip/polska-agencja-rozwoju-przedsiebiorczosci",
+  "fetched_at": "2026-12-22T15:48:15Z",
+  "names": [
+   "PARP",
+   "PARP / operatorzy regionalni",
+   "Polska Agencja Rozwoju Przedsiębiorczości"
+  ]
+ },
+ {
+  "id": "pfron",
+  "name": "Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych",
+  "short": "PFRON",
+  "kind": "inna",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "al. Jana Pawła II 13, 00-828 Warszawa",
+  "website": "https://www.pfron.org.pl/",
+  "contact_url": "https://www.pfron.org.pl/kontakt/",
+  "emails": [
+   {
+    "address": "programy@pfron.org.pl",
+    "for": "programy"
+   },
+   {
+    "address": "zadania_zlecane@pfron.org.pl",
+    "for": "zadania zlecane"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 581 84 10",
+    "for": "Infolinia PFRON"
+   },
+   {
+    "number": "+48 800 889 777",
+    "for": "Infolinia SOW"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/PFRON-1610351149247652",
+   "linkedin": null,
+   "x": "https://x.com/funduszpfron",
+   "youtube": "https://www.youtube.com/channel/UCzxWduRjGn_A8rEf_-FtL5Q",
+   "instagram": null
+  },
+  "source_url": "https://www.pfron.org.pl/kontakt/",
+  "fetched_at": "2026-12-22T15:44:05Z",
+  "names": [
+   "PFRON przez PUP",
+   "Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych"
+  ]
+ },
+ {
+  "id": "paih",
+  "name": "Polska Agencja Inwestycji i Handlu",
+  "short": "PAIH",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Krucza 50, 00-025 Warszawa",
+  "website": "https://www.paih.gov.pl/",
+  "contact_url": "https://www.paih.gov.pl/kontakt/",
+  "emails": [
+   {
+    "address": "paih24@paih.gov.pl",
+    "for": "PAIH24"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 334 99 55",
+    "for": "Serwis PAIH24"
+   },
+   {
+    "number": "+48 22 334 99 10",
+    "for": "Recepcja"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/PAIH.gov/",
+   "linkedin": "https://www.linkedin.com/company/polish-investment-and-trade-agency",
+   "x": "https://x.com/paih_pl",
+   "youtube": "https://www.youtube.com/@PAIHgovpl",
+   "instagram": "https://www.instagram.com/paih4business"
+  },
+  "source_url": "https://www.paih.gov.pl/kontakt/",
+  "fetched_at": "2026-12-22T15:44:42Z",
+  "names": [
+   "Polska Agencja Inwestycji i Handlu"
+  ]
+ },
+ {
+  "id": "frse",
+  "name": "Fundacja Rozwoju Systemu Edukacji",
+  "short": "FRSE",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "Al. Jerozolimskie 142A, 02-305 Warszawa",
+  "website": "https://www.frse.org.pl/",
+  "contact_url": "https://www.frse.org.pl/kontakt",
+  "emails": [
+   {
+    "address": "kontakt@frse.org.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 463 11 01",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/FRSE.fb",
+   "linkedin": "https://www.linkedin.com/company/frse/",
+   "x": "https://twitter.com/ErasmusPlus_PL",
+   "youtube": "https://www.youtube.com/c/FrseOrgPL",
+   "instagram": "https://www.instagram.com/frsedukacji/"
+  },
+  "source_url": "https://www.frse.org.pl/kontakt",
+  "fetched_at": "2026-12-22T15:44:37Z",
+  "names": [
+   "Fundacja Rozwoju Systemu Edukacji (Narodowa Agencja Programów Erasmus+ i EKS)",
+   "Fundacja Rozwoju Systemu Edukacji"
+  ]
+ },
+ {
+  "id": "nimit",
+  "name": "Narodowy Instytut Muzyki i Tańca",
+  "short": "NIMiT",
+  "kind": "inna",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Tamka 3, 00-349 Warszawa",
+  "website": "https://nimit.pl/",
+  "contact_url": "https://nimit.pl/kontakt/",
+  "emails": [
+   {
+    "address": "nimit@nimit.pl",
+    "for": "kontakt ogólny"
+   },
+   {
+    "address": "kpo@nimit.pl",
+    "for": "zapytania dot. KPO"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 829 20 15",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/NIMiTpolska/",
+   "linkedin": "https://www.linkedin.com/company/narodowy-instytut-muzyki-i-tanca/",
+   "x": null,
+   "youtube": "https://www.youtube.com/user/IMITpolska",
+   "instagram": "https://www.instagram.com/nimitpolska/"
+  },
+  "source_url": "https://nimit.pl/kontakt/",
+  "fetched_at": "2026-12-22T15:43:50Z",
+  "names": [
+   "Narodowy Instytut Muzyki i Tańca"
+  ]
+ },
+ {
+  "id": "niw",
+  "name": "Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego",
+  "short": "NIW-CRSO",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "al. Jana Pawła II 12, 00-124 Warszawa",
+  "website": "https://niw.gov.pl/",
+  "contact_url": "https://niw.gov.pl/kontakt/",
+  "emails": [
+   {
+    "address": "kontakt@niw.gov.pl",
+    "for": "kontakt ogólny"
+   },
+   {
+    "address": "fio@niw.gov.pl",
+    "for": "FIO"
+   },
+   {
+    "address": "proo@niw.gov.pl",
+    "for": "PROO"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 468 44 00",
+    "for": "Sekretariat"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/narodowyinstytutwolnosci",
+   "linkedin": "https://www.linkedin.com/company/narodowy-instytut-wolno%C5%9Bci",
+   "x": "https://x.com/niwcrso",
+   "youtube": "https://www.youtube.com/channel/UC7UbLDTgpd-1zIo8whidLwQ",
+   "instagram": "https://www.instagram.com/niwcrso/"
+  },
+  "source_url": "https://niw.gov.pl/kontakt/",
+  "fetched_at": "2026-12-22T15:43:48Z",
+  "names": [
+   "Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego"
+  ]
+ },
+ {
+  "id": "pelnomocnik-senioralny",
+  "name": "Pełnomocnik Rządu do spraw Polityki Senioralnej",
+  "short": "Polityka senioralna KPRM",
+  "kind": "inna",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "Al. Ujazdowskie 1/3, 00-583 Warszawa",
+  "website": "https://senior.gov.pl/",
+  "contact_url": "https://senior.gov.pl/web/senior/dane-kontaktowe",
+  "emails": [],
+  "phones": [
+   {
+    "number": "+48 222 500 151",
+    "for": "Infolinia dla Obywatela"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/PolitykaSenioralnaKPRM/",
+   "linkedin": null,
+   "x": null,
+   "youtube": null,
+   "instagram": null
+  },
+  "source_url": "https://senior.gov.pl/web/senior/dane-kontaktowe",
+  "fetched_at": "2026-12-22T15:47:34Z",
+  "names": [
+   "Pełnomocnik Rządu do spraw Polityki Senioralnej"
+  ]
+ },
+ {
+  "id": "arp",
+  "name": "Agencja Rozwoju Przemysłu S.A.",
+  "short": "ARP",
+  "kind": "agencja",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Nowy Świat 6/12, 00-400 Warszawa",
+  "website": "https://arp.pl/",
+  "contact_url": "https://arp.pl/pl/kontakt/",
+  "emails": [
+   {
+    "address": "poczta@arp.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 22 695 36 00",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://pl-pl.facebook.com/arpsa",
+   "linkedin": "https://www.linkedin.com/company/agencja-rozwoju-przemyslu-s-a",
+   "x": "https://twitter.com/AgencjaRozwoju",
+   "youtube": "https://www.youtube.com/channel/UC5q1Am1O9AV6uC4d_-yNCZA",
+   "instagram": "https://www.instagram.com/agencjarozwojuprzemyslu_arp"
+  },
+  "source_url": "https://arp.pl/pl/kontakt/",
+  "fetched_at": "2026-12-22T15:44:39Z",
+  "names": [
+   "ARP S.A.",
+   "Agencja Rozwoju Przemysłu S.A."
+  ]
+ },
+ {
+  "id": "wfosigw-torun",
+  "name": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Toruniu",
+  "short": "WFOŚiGW w Toruniu",
+  "kind": "fundusz-srodowiska",
+  "voivodeship": "kujawsko-pomorskie",
+  "city": "Toruń",
+  "address": "ul. Aleksandra Fredry 8, 87-100 Toruń",
+  "website": "https://wfosigw.torun.pl/",
+  "contact_url": "https://wfosigw.torun.pl/",
+  "emails": [
+   {
+    "address": "wfosigw@wfosigw.torun.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 56 621 23 00",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/wfosigw.torun/",
+   "linkedin": null,
+   "x": null,
+   "youtube": "https://www.youtube.com/channel/UCHdF8EzmwTzgjWVv3aPrHIw/featured",
+   "instagram": null
+  },
+  "source_url": "https://wfosigw.torun.pl/",
+  "fetched_at": "2026-12-22T15:43:51Z",
+  "names": [
+   "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Toruniu"
+  ]
+ },
+ {
+  "id": "um-dolnoslaskie",
+  "name": "Urząd Marszałkowski Województwa Dolnośląskiego",
+  "short": "Urząd Marszałkowski Województwa Dolnośląskiego",
+  "kind": "urzad-marszalkowski",
+  "voivodeship": "dolnośląskie",
+  "city": "Wrocław",
+  "address": "Wybrzeże J. Słowackiego 12-14, 50-411 Wrocław",
+  "website": "https://funduszeuedolnoslaskie.pl/",
+  "contact_url": "https://funduszeuedolnoslaskie.pl/skontaktuj-sie-w-sprawie-funduszy-europejskich",
+  "emails": [
+   {
+    "address": "pife@dolnyslask.pl",
+    "for": "Punkt Informacyjny Funduszy Europejskich"
+   },
+   {
+    "address": "rfe@dolnyslask.pl",
+    "for": "Rzecznik Funduszy Europejskich"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 71 776 95 01",
+    "for": "Infolinia"
+   },
+   {
+    "number": "+48 71 776 97 65",
+    "for": "Punkt Informacyjny Funduszy Europejskich we Wrocławiu"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/FunduszeUEdlaDolnegoSlaska/",
+   "linkedin": null,
+   "x": null,
+   "youtube": "https://www.youtube.com/channel/UCfq4EYiMBLYJYKVNl5vaCSg/videos",
+   "instagram": null
+  },
+  "source_url": "https://funduszeuedolnoslaskie.pl/skontaktuj-sie-w-sprawie-funduszy-europejskich",
+  "fetched_at": "2026-12-22T15:48:42Z",
+  "names": [
+   "Urząd Marszałkowski Województwa Dolnośląskiego",
+   "Zarząd Województwa Dolnośląskiego",
+   "Samorząd Województwa Dolnośląskiego"
+  ]
+ },
+ {
+  "id": "um-lodzkie",
+  "name": "Urząd Marszałkowski Województwa Łódzkiego",
+  "short": "Urząd Marszałkowski Województwa Łódzkiego",
+  "kind": "urzad-marszalkowski",
+  "voivodeship": "łódzkie",
+  "city": "Łódź",
+  "address": "al. Piłsudskiego 8, Łódź",
+  "website": "https://funduszeue.lodzkie.pl/",
+  "contact_url": "https://funduszeue.lodzkie.pl/kontakt",
+  "emails": [
+   {
+    "address": "info@lodzkie.pl",
+    "for": "kontakt ogólny"
+   },
+   {
+    "address": "pife.lodz@lodzkie.pl",
+    "for": "PIFE Łódź"
+   },
+   {
+    "address": "wefs@lodzkie.pl",
+    "for": "sprawy EFS"
+   },
+   {
+    "address": "wrp@lodzkie.pl",
+    "for": "sprawy rozwoju regionalnego"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 42 663 31 07",
+    "for": "konsultanci PIFE"
+   },
+   {
+    "number": "+48 42 663 34 05",
+    "for": "konsultanci PIFE"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/funduszeeuropejskiedlalodzkiego",
+   "linkedin": "https://pl.linkedin.com/company/umwl",
+   "x": "https://x.com/LodzkieFEL",
+   "youtube": "https://www.youtube.com/channel/UCJvtzYjKGdPrjjtSYoyIfPg",
+   "instagram": "https://www.instagram.com/funduszeeuropejskielodzkiego/"
+  },
+  "source_url": "https://funduszeue.lodzkie.pl/kontakt",
+  "fetched_at": "2026-12-22T15:44:45Z",
+  "names": [
+   "Instytucja Zarządzająca FEŁ2027 [Urząd Marszałkowski Województwa Łódzkiego]",
+   "Urząd Marszałkowski Województwa Łódzkiego",
+   "Zarząd Województwa Łódzkiego",
+   "Samorząd Województwa Łódzkiego"
+  ]
+ },
+ {
+  "id": "um-podkarpackie",
+  "name": "Urząd Marszałkowski Województwa Podkarpackiego",
+  "short": "Urząd Marszałkowski Województwa Podkarpackiego",
+  "kind": "urzad-marszalkowski",
+  "voivodeship": "podkarpackie",
+  "city": "Rzeszów",
+  "address": "al. Łukasza Cieplińskiego 4, 35-010 Rzeszów",
+  "website": "https://funduszeue.podkarpackie.pl/",
+  "contact_url": "https://funduszeue.podkarpackie.pl/punkty-informacyjne-funduszy-europejskich",
+  "emails": [
+   {
+    "address": "zapytaj@podkarpackie.pl",
+    "for": "pytania o Fundusze Europejskie"
+   },
+   {
+    "address": "pife.rzeszow@podkarpackie.pl",
+    "for": "PIFE Rzeszów"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 17 747 64 15",
+    "for": "Infolinia"
+   },
+   {
+    "number": "+48 17 850 17 00",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/funduszeeuropejskiedlapodkarpacia",
+   "linkedin": null,
+   "x": null,
+   "youtube": "https://www.youtube.com/channel/UCTh2AcSzr5LKaB6i9tJEf9g",
+   "instagram": "https://www.instagram.com/fundusze_ue_dla_podkarpacia/"
+  },
+  "source_url": "https://funduszeue.podkarpackie.pl/punkty-informacyjne-funduszy-europejskich",
+  "fetched_at": "2026-12-22T15:46:00Z",
+  "names": [
+   "Urząd Marszałkowski Województwa Podkarpackiego",
+   "Zarząd Województwa Podkarpackiego"
+  ]
+ },
+ {
+  "id": "komisja-europejska",
+  "name": "Komisja Europejska",
+  "short": "Komisja Europejska",
+  "kind": "unia-europejska",
+  "voivodeship": null,
+  "city": "Bruksela",
+  "address": null,
+  "website": "https://commission.europa.eu/index_pl",
+  "contact_url": "https://research-and-innovation.ec.europa.eu/contact-us/research-enquiry-service_en",
+  "emails": [],
+  "phones": [
+   {
+    "number": "00 800 6 7 8 9 10 11",
+    "for": "Europe Direct, pytania o UE"
+   },
+   {
+    "number": "+48 22 390 74 01",
+    "for": "Krajowy Punkt Kontaktowy programu Horyzont Europa (NCBR)"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/EuropeanCommission",
+   "linkedin": "https://www.linkedin.com/company/european-commission",
+   "x": "https://twitter.com/EUinPL",
+   "youtube": "https://www.youtube.com/user/eutube",
+   "instagram": "https://www.instagram.com/komisjaeuropejska/"
+  },
+  "source_url": "https://european-union.europa.eu/contact-eu/call-us_pl",
+  "fetched_at": "2026-12-22T15:44:03Z",
+  "names": [
+   "Komisja Europejska: Call for expression of interest",
+   "Komisja Europejska: Citizens, Equality, Rights and Values Programme (CERV)",
+   "Komisja Europejska: Creative Europe Programme (CREA)",
+   "Komisja Europejska: Digital Europe Programme (DIGITAL)",
+   "Komisja Europejska: EU Bodies and Agencies",
+   "Komisja Europejska: EU4Health Programme (EU4H)",
+   "Komisja Europejska: Erasmus+ (ERASMUS+)",
+   "Komisja Europejska: Euratom Research and Training Programme (EURATOM)",
+   "Komisja Europejska: Europe Direct (ED)",
+   "Komisja Europejska: European Defence Fund (EDF)",
+   "Komisja Europejska: European Maritime, Fisheries and Aquaculture Fund (EMFAF)",
+   "Komisja Europejska: European Solidarity Corps (ESC)",
+   "Komisja Europejska: Horizon Europe (HORIZON)",
+   "Komisja Europejska: Humanitarian Aid (HUMA)",
+   "Komisja Europejska: Information Measures for the Common Agricultural Policy (IMCAP)",
+   "Komisja Europejska: Information Measures for the EU Cohesion policy (IMREG)",
+   "Komisja Europejska: Innovation Fund (INNOVFUND)",
+   "Komisja Europejska: Just Transition Mechanism (JTM)",
+   "Komisja Europejska: Justice Programme (JUST)",
+   "Komisja Europejska: Neighbourhood, Development and International Cooperation Instrument – Global Europe (NDICI)",
+   "Komisja Europejska: Pilot Projects and Preparation Actions (PPPA)",
+   "Komisja Europejska: Programme for the Environment and Climate Action (LIFE)",
+   "Komisja Europejska: Union Civil Protection Mechanism (UCPM)"
+  ]
+ },
+ {
+  "id": "fnp",
+  "name": "Fundacja na rzecz Nauki Polskiej",
+  "short": "FNP",
+  "kind": "inna",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. I. Krasickiego 20/22, 02-611 Warszawa",
+  "website": "https://www.fnp.org.pl/",
+  "contact_url": "https://www.fnp.org.pl/kontakt/",
+  "emails": [],
+  "phones": [],
+  "social": {
+   "facebook": "https://www.facebook.com/FundacjanarzeczNaukiPolskiej",
+   "linkedin": null,
+   "x": "https://twitter.com/FNP_org_pl",
+   "youtube": "https://www.youtube.com/user/FundacjaFNP",
+   "instagram": null
+  },
+  "source_url": "https://www.fnp.org.pl/kontakt/",
+  "fetched_at": "2026-12-22T21:06:00Z",
+  "names": [
+   "Fundacja na rzecz Nauki Polskiej"
+  ]
+ },
+ {
+  "id": "visegrad",
+  "name": "Międzynarodowy Fundusz Wyszehradzki",
+  "short": "Fundusz Wyszehradzki",
+  "kind": "inna",
+  "voivodeship": null,
+  "city": "Bratysława",
+  "address": "Hviezdoslavovo námestie 9, 811 02 Bratislava, Słowacja",
+  "website": "https://www.visegradfund.org/",
+  "contact_url": "https://www.visegradfund.org/contact",
+  "emails": [
+   {
+    "address": "visegradfund@visegradfund.org",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+421 259 203 811",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/visegradfund/",
+   "linkedin": "https://linkedin.com/company/internationalvisegradfund",
+   "x": null,
+   "youtube": "https://www.youtube.com/channel/UCjmIvvOFAXHdTJaLTD4-HTA",
+   "instagram": "https://www.instagram.com/visegradfund"
+  },
+  "source_url": "https://www.visegradfund.org/contact",
+  "fetched_at": "2026-12-22T21:06:00Z",
+  "names": [
+   "Międzynarodowy Fundusz Wyszehradzki"
+  ]
+ },
+ {
+  "id": "lgd-korona-sadecka",
+  "name": "Lokalna Grupa Działania Korona Sądecka",
+  "short": "LGD Korona Sądecka",
+  "kind": "lgd",
+  "voivodeship": "małopolskie",
+  "city": "Nawojowa",
+  "address": "ul. Ogrodowa 12, 33-335 Nawojowa",
+  "website": "https://www.lgdkoronasadecka.pl/",
+  "contact_url": "https://www.lgdkoronasadecka.pl/portal/kontakt",
+  "emails": [
+   {
+    "address": "stowarzyszenie@lgdkoronasadecka.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 660 675 601",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/koronasadeckalgd",
+   "linkedin": null,
+   "x": null,
+   "youtube": null,
+   "instagram": null
+  },
+  "source_url": "https://www.lgdkoronasadecka.pl/portal/kontakt",
+  "fetched_at": "2026-12-23T02:58:00Z",
+  "names": [
+   "LGD Korona Sądecka"
+  ]
+ },
+ {
+  "id": "instytut-ksiazki",
+  "name": "Instytut Książki",
+  "short": "Instytut Książki",
+  "kind": "inna",
+  "voivodeship": "małopolskie",
+  "city": "Kraków",
+  "address": "ul. Zygmunta Wróblewskiego 6, 31-148 Kraków",
+  "website": "https://www.instytutksiazki.pl",
+  "contact_url": "https://www.instytutksiazki.pl/kontakt/",
+  "emails": [
+   {
+    "address": "biuro@instytutksiazki.pl",
+    "for": "biuro w Krakowie"
+   },
+   {
+    "address": "warszawa@instytutksiazki.pl",
+    "for": "biuro w Warszawie"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 12 617 19 00",
+    "for": "biuro w Krakowie"
+   },
+   {
+    "number": "+48 22 551 59 10",
+    "for": "biuro w Warszawie"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/InstytutKsiazki/",
+   "linkedin": "https://www.linkedin.com/company/instytut-ksiazki/",
+   "x": "https://x.com/instytutksiazki",
+   "youtube": "https://www.youtube.com/user/instytutksiazki",
+   "instagram": "https://www.instagram.com/instytutksiazki/"
+  },
+  "source_url": "https://www.instytutksiazki.pl/kontakt/",
+  "fetched_at": "2026-12-23T12:56:46Z",
+  "names": [
+   "Instytut Książki"
+  ]
+ },
+ {
+  "id": "euroregion-beskidy",
+  "name": "Stowarzyszenie „Region Beskidy” (Euroregion Beskidy)",
+  "short": "Euroregion Beskidy",
+  "kind": "inna",
+  "voivodeship": "śląskie",
+  "city": "Bielsko-Biała",
+  "address": "ul. Widok 18/3, 43-300 Bielsko-Biała",
+  "website": "https://www.euroregion-beskidy.pl",
+  "contact_url": "https://www.euroregion-beskidy.pl/kontakt/",
+  "emails": [
+   {
+    "address": "biuro@euroregion-beskidy.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 33 488 89 25",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/beskidyeuroregion",
+   "linkedin": null,
+   "x": null,
+   "youtube": null,
+   "instagram": null
+  },
+  "source_url": "https://www.euroregion-beskidy.pl/kontakt/",
+  "fetched_at": "2026-12-23T12:56:46Z",
+  "names": [
+   "Euroregion Beskidy"
+  ]
+ },
+ {
+  "id": "mswia",
+  "name": "Ministerstwo Spraw Wewnętrznych i Administracji",
+  "short": "MSWiA",
+  "kind": "ministerstwo",
+  "voivodeship": "mazowieckie",
+  "city": "Warszawa",
+  "address": "ul. Stefana Batorego 5, 02-591 Warszawa",
+  "website": "https://www.gov.pl/web/mswia",
+  "contact_url": "https://www.gov.pl/web/mswia/dane-kontaktowe",
+  "emails": [
+   {
+    "address": "kontakt@mswia.gov.pl",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "phones": [
+   {
+    "number": "+48 222 500 112",
+    "for": "kontakt ogólny"
+   }
+  ],
+  "social": {
+   "facebook": "https://www.facebook.com/MSWiARP",
+   "linkedin": null,
+   "x": "https://www.twitter.com/MSWiA_GOV_PL",
+   "youtube": "https://www.youtube.com/MSWiARP",
+   "instagram": "https://www.instagram.com/MSWiA_GOV_PL/"
+  },
+  "source_url": "https://www.gov.pl/web/mswia/dane-kontaktowe",
+  "fetched_at": "2026-12-24T03:41:09Z",
+  "names": [
+   "Ministerstwo Spraw Wewnętrznych i Administracji"
+  ]
+ },
+ {
+  "id": "amaltea",
+  "name": "Konsorcjum AMALTEA",
+  "short": "AMALTEA",
+  "kind": "unia-europejska",
+  "voivodeship": null,
+  "city": null,
+  "address": null,
+  "website": "https://amaltea-project.eu/",
+  "contact_url": "https://amaltea-project.eu/contacts/",
+  "emails": [],
+  "phones": [],
+  "social": {
+   "facebook": null,
+   "linkedin": "https://www.linkedin.com/company/amaltea-project/",
+   "x": null,
+   "youtube": null,
+   "instagram": null
+  },
+  "source_url": "https://amaltea-project.eu/contacts/",
+  "fetched_at": "2026-12-24T03:41:09Z",
+  "names": [
+   "Konsorcjum AMALTEA, środki Komisji Europejskiej"
+  ]
+ }
+]

@@ -1,0 +1,346 @@
+{
+ "arimr": {
+  "records": 10,
+  "open": 8,
+  "planned": 2,
+  "duplicates_of_existing": 2,
+  "requests": 9,
+  "fetched_at": "2026-12-24T07:38:38.661Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/arimr/harmonogram-naborow-wnioskow-ps-wpr-na-lata-2023-2027"
+ },
+ "book-institute": {
+  "records": 3,
+  "open": 3,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 4,
+  "fetched_at": "2026-12-24T07:44:31.851Z",
+  "robots_txt": "https://www.instytutksiazki.pl: allowed",
+  "list_url": "https://www.instytutksiazki.pl/programy/"
+ },
+ "closed-institutions": {
+  "records": 10,
+  "open": 10,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 137,
+  "fetched_at": "2026-12-24T07:56:35.334Z",
+  "robots_txt": "https://www.bgk.pl: allowed; https://www.biznes.gov.pl: allowed; https://esabic.pl: allowed",
+  "list_url": "https://www.bgk.pl/mapa-serwisu-strony/sitemap.xml"
+ },
+ "cppc": {
+  "records": 4,
+  "open": 4,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 7,
+  "fetched_at": "2026-12-24T07:16:36.948Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/cppc/nabory-cppc"
+ },
+ "eog": {
+  "records": 12,
+  "open": 8,
+  "planned": 4,
+  "duplicates_of_existing": 0,
+  "requests": 15,
+  "fetched_at": "2026-12-24T07:43:38.710Z",
+  "robots_txt": "https://eeagrants.org: allowed",
+  "list_url": "https://eeagrants.org/pl/poland/calls"
+ },
+ "eu-ft": {
+  "records": 479,
+  "open": 248,
+  "planned": 231,
+  "duplicates_of_existing": 0,
+  "requests": 162,
+  "fetched_at": "2026-12-24T07:24:43.543Z",
+  "robots_txt": "https://ec.europa.eu: allowed",
+  "list_url": "https://ec.europa.eu/info/funding-tenders/opportunities/data/referenceData/grantsTenders.json"
+ },
+ "euroregions": {
+  "records": 13,
+  "open": 8,
+  "planned": 5,
+  "duplicates_of_existing": 0,
+  "requests": 10,
+  "fetched_at": "2026-12-24T07:44:44.187Z",
+  "robots_txt": "https://euroregion-nysa.pl: allowed; https://www.interreg.olza.pl: allowed; https://euroregion-silesia.pl: allowed; https://www.euroregion-beskidy.pl: allowed; https://pomerania.org.pl: allowed",
+  "list_url": "https://euroregion-nysa.pl/index.php/pl/main-programy-i-fundusze/polska-saksonia/426-terminy-naborow-i-posiedzen-ks-fmp-pl-sn-2021-2027-w-2027-roku"
+ },
+ "fe-monthly": {
+  "records": 112,
+  "open": 110,
+  "planned": 2,
+  "duplicates_of_existing": 0,
+  "requests": 5,
+  "fetched_at": "2026-12-24T07:16:45.031Z",
+  "robots_txt": "https://funduszeeuropejskie.gov.pl: allowed",
+  "list_url": "https://funduszeeuropejskie.gov.pl/aktualnosci/nabory-z-funduszy-europejskich-w-grudniu-2026-roku"
+ },
+ "fe-regions": {
+  "records": 183,
+  "open": 162,
+  "planned": 21,
+  "duplicates_of_existing": 0,
+  "requests": 251,
+  "fetched_at": "2026-12-24T07:19:05.072Z",
+  "robots_txt": "https://funduszeue.lubuskie.pl: allowed; https://funduszeue.lubelskie.pl: no robots.txt (HTTP 404), allowed; https://funduszeue.wielkopolskie.pl: allowed; https://fundusze.malopolska.pl: allowed; https://funduszeue.wzp.pl: allowed; https://funduszeue.podkarpackie.pl: allowed; https://funduszeue.slaskie.pl: allowed; https://funduszeuedolnoslaskie.pl: allowed; https://funduszeeuropejskie.warmia.mazury.pl: allowed; https://funduszeueswietokrzyskie.pl: allowed; https://funduszeue.lodzkie.pl: allowed; https://funduszeuepomorskie.pl: allowed; https://funduszeue.opolskie.pl: allowed; https://www.cupt.gov.pl: allowed; https://funduszeuepodlaskie.pl: no robots.txt (HTTP 404), allowed; https://funduszeue.kujawsko-pomorskie.pl: allowed; https://funduszeuedlamazowsza.eu: allowed",
+  "list_url": "https://www.funduszeeuropejskie.gov.pl"
+ },
+ "fe-schedules": {
+  "records": 658,
+  "open": 248,
+  "planned": 410,
+  "duplicates_of_existing": 0,
+  "requests": 32,
+  "fetched_at": "2026-12-24T07:57:31.758Z",
+  "robots_txt": "https://funduszeeuropejskie.gov.pl: allowed; https://polskawschodnia.gov.pl: allowed; https://fundusze.malopolska.pl: allowed",
+  "list_url": "https://funduszeeuropejskie.gov.pl/nabory-wnioskow/harmonogramy-naborow-fe"
+ },
+ "fnp": {
+  "records": 3,
+  "open": 1,
+  "planned": 2,
+  "duplicates_of_existing": 0,
+  "requests": 18,
+  "fetched_at": "2026-12-24T07:44:25.632Z",
+  "robots_txt": "https://www.fnp.org.pl: allowed",
+  "list_url": "https://www.fnp.org.pl/aktualnosci/"
+ },
+ "foundations": {
+  "records": 16,
+  "open": 14,
+  "planned": 2,
+  "duplicates_of_existing": 0,
+  "requests": 32,
+  "fetched_at": "2026-12-24T07:51:55.743Z",
+  "robots_txt": "https://fundacja.pzu.pl: allowed; https://www.fundacjalotto.pl: allowed; https://zaiks.org.pl: allowed; https://fwpn.org.pl: allowed; https://fulbright.edu.pl: allowed; https://nlnet.nl: allowed; https://ngi.eu: allowed; https://amaltea-project.eu: allowed; https://eithealth.eu: allowed; https://www.eiturbanmobility.eu: allowed; https://www.eitfood.eu: allowed",
+  "list_url": "https://fundacja.pzu.pl/dotacje"
+ },
+ "frse": {
+  "records": 13,
+  "open": 11,
+  "planned": 2,
+  "duplicates_of_existing": 0,
+  "requests": 4,
+  "fetched_at": "2026-12-24T07:35:46.713Z",
+  "robots_txt": "https://www.frse.org.pl: allowed; https://eks.org.pl: allowed",
+  "list_url": "https://www.frse.org.pl/aktualnosci/erasmus-2027-przewodnik-po-programie-informacje-o-naborach-kluczowe-terminy"
+ },
+ "leader": {
+  "records": 56,
+  "open": 40,
+  "planned": 16,
+  "duplicates_of_existing": 0,
+  "requests": 300,
+  "fetched_at": "2026-12-24T07:39:58.019Z",
+  "robots_txt": "https://www.blgd.eu: allowed; https://dirow.pl: no robots.txt (HTTP 404), allowed; https://www.lgdprym.pl: allowed; https://www.lgdrazem.pl: allowed; https://www.lgdrw.pl: no robots.txt (HTTP 404), allowed; https://www.lobez.org: allowed; https://www.krolewskieponidzie.pl: allowed; https://www.polnocnemazowsze.pl: allowed; https://www.partnerstwowrozwoju.pl: allowed; https://www.lgdpolnocnamalopolska.pl: allowed; https://jablkowakraina.pl: allowed; https://partnerstwowrozwoju.pl: allowed; https://www.trzydoliny.eu: allowed; https://www.lgdwr.pl: allowed; https://lgdrw.pl: no robots.txt (HTTP 404), allowed; https://www.znamiwarto.pl: allowed; https://www.lgdparczew.pl: no robots.txt (HTTP 404), allowed; https://www.lgdkoronasadecka.pl: no robots.txt (HTTP 404), allowed; https://lgdgryflandia.pl: allowed; https://www.zielonesiolo.pl: allowed; https://www.lasovia.com.pl: no robots.txt (HTTP 404), allowed; https://lgdparczew.pl: no robots.txt (HTTP 404), allowed; https://www.lgdpm.pl: allowed; https://www.pds.org.pl: allowed; https://www.wstega-kociewia.pl: no robots.txt (HTTP 404), allowed; https://www.lgdzapiecek.pl: allowed; https://www.lgdkrasnik.pl: allowed; https://ksiestwo.nysa.pl: allowed; https://lgdzapiecek.pl: allowed; https://lgdkrasnik.pl: allowed; https://www.lgddolinadrwecy.org.pl: allowed; https://lgd2.lgdlubartow.org.pl: allowed; https://www.dolinagielczwi.org: allowed; https://www.dorzeczewisloka.pl: no robots.txt (HTTP 404), allowed; https://www.krzemiennykrag.info: allowed; https://dolinagielczwi.org: allowed; https://lgdnbp.pl: allowed; https://www.koronakrakowa.pl: allowed; https://lgdprowent.pl: allowed; https://www.razem-dla-rozwoju.pl: allowed; https://www.regionsanuitrzebosnicy.pl: allowed; https://www.krainamlekiemplynaca.pl: no robots.txt (HTTP 404), allowed; https://www.wrzosowakraina.pl: allowed; https://www.lgdkrasnystaw.pl: allowed; https://www.ziemiachelmonskiego.pl: allowed; https://wrzosowakraina.pl: allowed; https://ziemiachelmonskiego.pl: allowed; https://www.lesnakrainalgd.pl: allowed; https://lgdpowiatwielicki.eu: allowed; https://lesnakrainalgd.pl: allowed; https://lgdzc.pl: allowed; https://www.lgdsasiedzi.eu: allowed; https://www.liderpojezierza.pl: allowed; https://www.olgd.org.pl: allowed; https://www.zielonemostynarwi.pl: allowed; https://regionsanuitrzebosnicy.pl: allowed; https://samorzad.gov.pl: allowed",
+  "list_url": "https://ksow.pl/baza-danych/lgd-2014-2020"
+ },
+ "marshals": {
+  "records": 55,
+  "open": 54,
+  "planned": 1,
+  "duplicates_of_existing": 0,
+  "requests": 264,
+  "fetched_at": "2026-12-24T08:17:41.801Z",
+  "robots_txt": "https://warmia.mazury.pl: allowed; https://umwd.dolnyslask.pl: no robots.txt (HTTP 404), allowed; https://bip.umww.pl: allowed; https://bip.lodzkie.pl: allowed; https://dialog.mazovia.pl: allowed; https://www.umww.pl: allowed; https://pomorskie.eu: allowed; https://promocja.lubelskie.pl: allowed; https://ngo.kujawsko-pomorskie.pl: allowed; https://bip.podlaskie.eu: allowed; http://www.bip.umww.pl: allowed",
+  "list_url": "https://umwd.dolnyslask.pl/kultura/aktualnosci/"
+ },
+ "mkidn": {
+  "records": 34,
+  "open": 34,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 38,
+  "fetched_at": "2026-12-24T07:35:41.578Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/kultura/programy-2027"
+ },
+ "mrpips": {
+  "records": 1,
+  "open": 1,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 14,
+  "fetched_at": "2026-12-24T07:38:18.098Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/rodzina/programy-i-projekty-program-maluch"
+ },
+ "msit": {
+  "records": 14,
+  "open": 2,
+  "planned": 12,
+  "duplicates_of_existing": 0,
+  "requests": 0,
+  "fetched_at": "2026-12-24T07:36:14.782Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/sport/wiadomosci"
+ },
+ "national-offices": {
+  "records": 24,
+  "open": 17,
+  "planned": 7,
+  "duplicates_of_existing": 0,
+  "requests": 51,
+  "fetched_at": "2026-12-24T08:02:17.592Z",
+  "robots_txt": "https://www.gov.pl: allowed; https://iam.pl: allowed; https://wymianymlodziezy.frse.org.pl: allowed; https://pnwm.org: allowed; https://cbss.org: allowed; https://socialinnovationplus.eu: allowed; https://www.bgk.pl: allowed; https://www.senat.gov.pl: allowed; https://abm.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/obrona-narodowa/aktualne-ogloszenia-najnowsze"
+ },
+ "nawa": {
+  "records": 5,
+  "open": 5,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 6,
+  "fetched_at": "2026-12-24T07:34:27.489Z",
+  "robots_txt": "https://nawa.gov.pl: allowed",
+  "list_url": "https://nawa.gov.pl/bip/nabory-do-programow/nabory-trwajace"
+ },
+ "ncbr": {
+  "records": 11,
+  "open": 10,
+  "planned": 1,
+  "duplicates_of_existing": 0,
+  "requests": 4,
+  "fetched_at": "2026-12-24T07:33:58.182Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/api/data/competition-search?type=NCBR&language=pl&page=0&size=50&sort=announcementDate,desc"
+ },
+ "nck": {
+  "records": 2,
+  "open": 2,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 4,
+  "fetched_at": "2026-12-24T07:37:45.843Z",
+  "robots_txt": "https://nck.pl: allowed",
+  "list_url": "https://nck.pl/dotacje-i-stypendia/dotacje"
+ },
+ "ncn": {
+  "records": 11,
+  "open": 6,
+  "planned": 5,
+  "duplicates_of_existing": 0,
+  "requests": 10,
+  "fetched_at": "2026-12-24T07:34:17.010Z",
+  "robots_txt": "https://ncn.gov.pl: allowed",
+  "list_url": "https://ncn.gov.pl/finansowanie-nauki/konkursy/harmonogram"
+ },
+ "nfosigw": {
+  "records": 45,
+  "open": 36,
+  "planned": 8,
+  "duplicates_of_existing": 2,
+  "requests": 92,
+  "fetched_at": "2026-12-24T07:27:58.433Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/nfosigw/harmonogram-naborow"
+ },
+ "nfosigw-programs": {
+  "records": 3,
+  "open": 3,
+  "planned": 0,
+  "duplicates_of_existing": 1,
+  "requests": 11,
+  "fetched_at": "2026-12-24T07:24:56.351Z",
+  "robots_txt": "https://czystepowietrze.gov.pl: allowed; https://mojecieplo.gov.pl: allowed; https://przydomowemagazyny.gov.pl: allowed; https://mojprad.gov.pl: allowed; https://naszeauto.gov.pl: allowed",
+  "list_url": "https://czystepowietrze.gov.pl/wez-dofinansowanie"
+ },
+ "nimit": {
+  "records": 2,
+  "open": 2,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 4,
+  "fetched_at": "2026-12-24T07:37:52.028Z",
+  "robots_txt": "https://nimit.pl: allowed",
+  "list_url": "https://nimit.pl/aktualnosci/"
+ },
+ "niw": {
+  "records": 3,
+  "open": 1,
+  "planned": 2,
+  "duplicates_of_existing": 0,
+  "requests": 33,
+  "fetched_at": "2026-12-24T07:37:19.038Z",
+  "robots_txt": "https://niw.gov.pl: allowed",
+  "list_url": "https://niw.gov.pl/"
+ },
+ "paih": {
+  "records": 1,
+  "open": 0,
+  "planned": 1,
+  "duplicates_of_existing": 0,
+  "requests": 3,
+  "fetched_at": "2026-12-24T07:38:22.412Z",
+  "robots_txt": "https://pmt.paih.gov.pl: no robots.txt (HTTP 404), allowed",
+  "list_url": "https://pmt.paih.gov.pl/o-projekcie/nabory-i-dokumentacja/nabory-2027/"
+ },
+ "pfron": {
+  "records": 1,
+  "open": 1,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 7,
+  "fetched_at": "2026-12-24T07:37:39.469Z",
+  "robots_txt": "https://www.pfron.org.pl: no robots.txt (HTTP 404), allowed",
+  "list_url": "https://www.pfron.org.pl/aktualnosci/"
+ },
+ "pup-calls": {
+  "records": 593,
+  "open": 6,
+  "planned": 5,
+  "closed": 458,
+  "no_deadline": 124,
+  "offices": 352,
+  "offices_failed": 0,
+  "duplicates_of_existing": 0,
+  "requests": 1433,
+  "fetched_at": "2026-12-24T07:33:52.070Z",
+  "robots_txt": "352 hosts, robots.txt checked per host; refused: 0",
+  "list_url": "https://*.praca.gov.pl/rynek-pracy/aktualnosci"
+ },
+ "senior": {
+  "records": 3,
+  "open": 3,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 5,
+  "fetched_at": "2026-12-24T07:37:27.130Z",
+  "robots_txt": "https://www.gov.pl: allowed",
+  "list_url": "https://www.gov.pl/web/senior"
+ },
+ "visegrad": {
+  "records": 4,
+  "open": 0,
+  "planned": 4,
+  "duplicates_of_existing": 0,
+  "requests": 5,
+  "fetched_at": "2026-12-24T07:43:47.159Z",
+  "robots_txt": "https://www.visegradfund.org: allowed",
+  "list_url": "https://www.visegradfund.org/apply/grants/"
+ },
+ "wfosigw": {
+  "records": 135,
+  "open": 106,
+  "planned": 28,
+  "duplicates_of_existing": 0,
+  "requests": 300,
+  "fetched_at": "2026-12-24T07:43:10.466Z",
+  "robots_txt": "https://www.wfos.krakow.pl: allowed; https://www.wfosigw.rzeszow.pl: allowed; https://wfos.lublin.pl: allowed; https://www.wfos.szczecin.pl: allowed; https://www.wfos.com.pl: allowed; https://www.wfosgw.poznan.pl: allowed; https://wfosigw.olsztyn.pl: allowed; https://wfos.gdansk.pl: allowed; https://wfosigw.torun.pl: allowed; https://www.wfosigw.zgora.pl: allowed; https://wfosigw.bialystok.pl: allowed; https://www.wfosigw.lodz.pl: allowed; https://wfosigw.zgora.pl: allowed; https://wfosigw.katowice.pl: allowed; https://www.wfosigw.opole.pl: allowed; https://www.wfos.lublin.pl: allowed",
+  "list_url": "https://wfosigw.katowice.pl/harmonogram-naborow-2027/"
+ },
+ "wod2021": {
+  "records": 44,
+  "open": 44,
+  "planned": 0,
+  "duplicates_of_existing": 0,
+  "requests": 38,
+  "fetched_at": "2026-12-24T07:18:17.650Z",
+  "robots_txt": "https://wod.cst2021.gov.pl: allowed",
+  "list_url": "https://wod.cst2021.gov.pl/callForProposals"
+ }
+}

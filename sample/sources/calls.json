@@ -1,0 +1,1127 @@
+[
+ {
+  "id": "arimr-i-13-4-2027-01-04",
+  "title": "ARiMR, PS WPR 2023-2027, I.13.4: Rozwój współpracy producentów w ramach systemów jakości żywności (harmonogram 2026)",
+  "funder": "Agencja Restrukturyzacji i Modernizacji Rolnictwa",
+  "beneficiary": "1. Podmioty posiadające osobowość prawną, w tym: a) spółdzielnia w rozumieniu przepisów prawa spółdzielczego – która wytwarza lub której członkowie wytwarzają produkty w ramach systemu jakości żywności, b) grupa producentów rolnych, organizacja producentów, stowarzyszenie -których członkami są w przynajmniej 60 % producenci posiadający certyfikat lub świadectwo jakości, potwierdzające wytwarzanie produktów w danym systemie jakości żywności, c) grupa wpisana do wykazu grup, o którym mowa w …",
+  "amount": "pula naboru 75,83 mln PLN (orientacyjnie)",
+  "amount_quote": "Orientacyjne limity środków, I.13.4: 75,83 mln PLN",
+  "deadline": "2027-01-04",
+  "starts_at": "2026-11-05",
+  "url": "https://www.gov.pl/web/arimr/i134-rozwoj-wspolpracy-producentow-w-ramach-systemow-jakosci-zywnosci2",
+  "source": "ARiMR, harmonogram naborów PS WPR 2023-2027",
+  "status": "open",
+  "source_id": "arimr",
+  "source_url": "https://www.gov.pl/web/arimr/i134-rozwoj-wspolpracy-producentow-w-ramach-systemow-jakosci-zywnosci2",
+  "fetched_at": "2026-12-24T07:38:22.413Z",
+  "deadline_quote": "Orientacyjny termin naboru: 5 listopada - 4 stycznia 2027 r.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 75,83 mln PLN (orientacyjnie)",
+   "deadline": "2027-01-04"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "book-institute-inne-tradycje",
+  "title": "Instytut Książki: Inne Tradycje",
+  "funder": "Instytut Książki",
+  "beneficiary": "polscy wydawcy: firmy i organizacje pozarządowe",
+  "amount": null,
+  "deadline": null,
+  "url": "https://www.instytutksiazki.pl/programy/inne-tradycje/",
+  "source": "Instytut Książki, strona programu",
+  "status": "open",
+  "source_id": "book-institute",
+  "source_url": "https://www.instytutksiazki.pl/programy/inne-tradycje/",
+  "fetched_at": "2026-12-24T07:44:25.633Z",
+  "deadline_quote": "Oferty będą przyjmowane w trybie ciągłym.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "do 160 000 zł brutto rocznie na 1 wydawcę (najwyżej 6 publikacji)",
+   "deadline": null
+  },
+  "amount_quote": "sumaryczna wartość dofinansowania dla jednego wydawcy nie może przekroczyć w tym okresie kwoty stu sześćdziesięciu tysięcy (160 000) złotych brutto",
+  "support": [
+   "dotacja"
+  ],
+  "applicants": [
+   "firmy",
+   "organizacje-spoleczne"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "closed-institutions-esa-bic-poland",
+  "title": "ESA BIC Poland: dofinansowanie i inkubator dla startupu, który wykorzystuje technologie kosmiczne",
+  "funder": "Agencja Rozwoju Przemysłu S.A.",
+  "beneficiary": "Mikro, mała albo średnia firma w Polsce, która działa nie dłużej niż 5 lat, albo osoba, która zakłada taką firmę",
+  "amount": "na 1 projekt do 50 000 EUR",
+  "amount_quote": "Incentive up to 50 000 EURO",
+  "deadline": "2027-04-24",
+  "url": "https://esabic.pl/",
+  "source": "ESA BIC Poland, strona programu",
+  "status": "open",
+  "source_id": "closed-institutions",
+  "source_url": "https://esabic.pl/",
+  "fetched_at": "2026-12-24T07:51:55.745Z",
+  "deadline_quote": "Apply by the end of 24 April 2027!",
+  "applicants": [
+   "firmy",
+   "zakladajacy-firme"
+  ],
+  "sizes": [
+   "micro",
+   "small",
+   "medium"
+  ],
+  "max_company_age_months": 60,
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "na 1 projekt do 50 000 EUR",
+   "deadline": "2027-04-24",
+   "criteria": {
+    "sizes": [
+     "micro",
+     "small",
+     "medium"
+    ],
+    "max_company_age_months": 60
+   }
+  },
+  "changed_at": "2026-12-24",
+  "change": []
+ },
+ {
+  "id": "cppc-ferc0204ip0100526",
+  "title": "FERC 2.4 Pilotaż wdrożenia rozwiązań open source",
+  "funder": "Centrum Projektów Polska Cyfrowa",
+  "beneficiary": "Centrum Projektów Polska Cyfrowa (lista projektów)",
+  "amount": "pula naboru 12 545 477,36 zł",
+  "amount_quote": "Kwota alokacji: 12 545 477,36 PLN",
+  "deadline": "2027-01-29",
+  "starts_at": "2026-12-04",
+  "url": "https://www.gov.pl/web/cppc/FERC0204IP0100526",
+  "source": "Centrum Projektów Polska Cyfrowa, strona naboru",
+  "status": "open",
+  "source_id": "cppc",
+  "source_url": "https://www.gov.pl/web/cppc/FERC0204IP0100526",
+  "fetched_at": "2026-12-24T07:16:24.859Z",
+  "deadline_quote": "Harmonogram naboru Termin naboru: 04.12.2026 r. – 29.01.2027 r.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 12 545 477,36 zł",
+   "deadline": "2027-01-29"
+  },
+  "applicants": [
+   "wskazany"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "eog-increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female",
+  "title": "Fundusze Norweskie i EOG, Zielony biznes i innowacje: Wzrost konkurencyjności przedsiębiorstw poprzez zielone innowacje – wzmocnienie rozwoju przedsiębiorstw prowadzonych przez kobiety",
+  "funder": "Polska Agencja Rozwoju Przedsiębiorczości",
+  "beneficiary": "Mikroprzedsiębiorcy, mali lub średni przedsiębiorcy prowadzący aktywną działalność gospodarczą na terytorium Rzeczypospolitej Polskiej co najmniej od 2 pełnych lat obrotowych na dzień zakończenia naboru, którzy zgodnie z dokumentem rejestrowym są zarządzani lub współzarządzani przez kobietę uczestniczącą w procesie decyzyjnym (np. jako członek zarządu) oraz będącą właścicielką lub współwłaścicielką.",
+  "amount": "pula naboru 8 000 000 EUR; na 1 projekt od 50 000 EUR do 300 000 EUR",
+  "amount_quote": "budget: 8 000 000 EUR; grant-from: 50 000 EUR; grant-to: 300 000 EUR",
+  "deadline": "2027-03-31",
+  "url": "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female-owned-and-female-led-businesses",
+  "source": "Fundusze Norweskie i EOG, nabory",
+  "status": "open",
+  "source_id": "eog",
+  "source_url": "https://eeagrants.org/pl/poland/programmes/green-business-and-innovation/calls/increased-competitiveness-enterprises-through-green-innovation-strengthening-growth-female-owned-and-female-led-businesses",
+  "fetched_at": "2026-12-24T07:43:10.467Z",
+  "deadline_quote": "Zakończenie naboru 31/03/2027",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 8 000 000 EUR; na 1 projekt od 50 000 EUR do 300 000 EUR",
+   "deadline": "2027-03-31"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "eu-ft-cerv-2026-citizens-rem-gencrime-1",
+  "title": "Strengthening the remembrance of Roma victims (CERV-2026-CITIZENS-REM-GENCRIME-1)",
+  "funder": "Komisja Europejska: Citizens, Equality, Rights and Values Programme (CERV)",
+  "beneficiary": "for lead applicants (i.e. the “Coordinator”): be non-profit legal entities (public or private bodies) or an international organisation; […] for co-applicants: be non-profit or for-profit legal entities (public or private bodies).",
+  "amount": "pula naboru 28 000 000 EUR, wspólna dla 5 tematów",
+  "deadline": "2027-02-24",
+  "starts_at": "2026-10-21",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-gencrime-1",
+  "source": "EU Funding & Tenders Portal",
+  "status": "open",
+  "source_id": "eu-ft",
+  "source_url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/cerv-2026-citizens-rem-gencrime-1",
+  "fetched_at": "2026-12-24T07:19:05.079Z",
+  "deadline_quote": "\"deadlineDatesLong\":[1803427200000]",
+  "amount_quote": "{\"budgetYearMap\":{\"2026\":\"28000000\"},\"minContribution\":0,\"maxContribution\":0}",
+  "facts": {
+   "tags": [
+    "kultura",
+    "młodzież",
+    "społeczeństwo obywatelskie",
+    "demokracja",
+    "równość"
+   ],
+   "who": [],
+   "where": "ue",
+   "amount": "pula naboru 28 000 000 EUR, wspólna dla 5 tematów",
+   "deadline": "2027-02-24"
+  },
+  "applicants": [],
+  "changed_at": "2026-12-23",
+  "change": [
+   {
+    "field": "amount",
+    "was": null
+   }
+  ]
+ },
+ {
+  "id": "euroregions-beskidy-2027-01-08",
+  "title": "Interreg Polska-Słowacja: Fundusz Małych Projektów, IV nabór, kultura i turystyka (priorytet 3), Euroregion Beskidy",
+  "funder": "Euroregion Beskidy",
+  "beneficiary": "jednostki publiczne i organizacje bez celu zysku z obszaru wsparcia",
+  "amount": "pula naboru 600 000 EUR; na 1 projekt od 10 000 EUR do 80 000 EUR",
+  "amount_quote": "dostępna w IV naborze alokacja z Europejskiego Funduszu Rozwoju Regionalnego – 600 000,00 EUR […] min. 10 000,00 EUR max. 80 000,00 EUR",
+  "deadline": "2027-01-08",
+  "starts_at": "2026-12-07",
+  "url": "https://www.euroregion-beskidy.pl/nabory-sk/",
+  "source": "Euroregion Beskidy, terminy naborów",
+  "status": "open",
+  "source_id": "euroregions",
+  "source_url": "https://www.euroregion-beskidy.pl/nabory-sk/",
+  "fetched_at": "2026-12-24T07:44:31.852Z",
+  "deadline_quote": "Czas trwania naboru od 07.12.2026 do 08.01.2027 do godziny 15:00",
+  "voivodeships": [
+   "śląskie",
+   "małopolskie"
+  ],
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": [
+    "śląskie",
+    "małopolskie"
+   ],
+   "amount": "pula naboru 600 000 EUR; na 1 projekt od 10 000 EUR do 80 000 EUR",
+   "deadline": "2027-01-08"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "applicants": [
+   "organizacje-spoleczne",
+   "gminy-i-powiaty"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "fe-monthly-025574e192d2",
+  "title": "FE Podkarpackie 8.5 Usługi społeczne świadczone w społeczności lokalnej nabór nr FEPK.08.05-IZ.00-001/24",
+  "funder": "Urząd Marszałkowski Województwa Podkarpackiego",
+  "beneficiary": "O dofinansowanie projektu zgodnie z SZOP mogą ubiegać się wyłącznie organizacje społeczne i związki wyznaniowe – Lokalne Grupy Działania.",
+  "amount": "25.04 mln zł",
+  "amount_quote": "Podkarpackie!H5 \"Budżet naboru (w milionach złotych, dwa \" = 25.04",
+  "deadline": "2028-12-31",
+  "starts_at": "2024-10-28",
+  "url": "https://funduszeue.podkarpackie.pl/nabory-wnioskow/8-5-uslugi-spoleczne-swiadczone-w-spolecznosci-lokalnej-nabor-nr-fepk-08-05-iz-00-001-24a",
+  "source": "Portal Funduszy Europejskich (MFiPR), tabela naborów XLSX",
+  "status": "open",
+  "source_id": "fe-monthly",
+  "source_url": "https://funduszeue.podkarpackie.pl/nabory-wnioskow/8-5-uslugi-spoleczne-swiadczone-w-spolecznosci-lokalnej-nabor-nr-fepk-08-05-iz-00-001-24a",
+  "fetched_at": "2026-12-24T07:16:36.951Z",
+  "deadline_quote": "Termin, do którego można składać wnioski 31 grudnia 2028",
+  "number": "FEPK.08.05-IZ.00-001/24",
+  "facts": {
+   "tags": [
+    "środowisko",
+    "włączenie społeczne"
+   ],
+   "who": [
+    "wskazany"
+   ],
+   "where": [
+    "podkarpackie"
+   ],
+   "amount": "pula naboru 25,04 mln zł",
+   "deadline": "2028-12-31",
+   "criteria": {
+    "intensity_pct": 95
+   }
+  },
+  "applicants": [
+   "wskazany"
+  ],
+  "changed_at": "2026-12-24",
+  "change": [
+   {
+    "field": "status",
+    "was": "planned"
+   }
+  ]
+ },
+ {
+  "id": "fe-regions-feds-02-01-iz-00-539-26",
+  "title": "FE Dolnośląskie 2.1 Efektywność energetyczna w budynkach publicznych – Inny Instrument Terytorialny Subregionu Wrocławskiego",
+  "funder": "Urząd Marszałkowski Województwa Dolnośląskiego",
+  "beneficiary": "Wniosek w naborze może składać następujący podmiot Wnioskodawca/Beneficjent:\nGmina Udanin",
+  "amount": "pula naboru 1 453 552,50 zł",
+  "amount_quote": "pula środków przeznaczona na dofinansowanie projektów 1 453 552,50 PLN",
+  "deadline": "2026-12-31",
+  "starts_at": "2026-10-23",
+  "url": "https://funduszeuedolnoslaskie.pl/nabory/14928-nabor-niekonkurencyjny-nr-feds0201-iz00-53926-dzialanie-21-efektywnosc-energetyczna-w",
+  "source": "FE Dolnośląskie, strona naboru",
+  "status": "open",
+  "source_id": "fe-regions",
+  "source_url": "https://funduszeuedolnoslaskie.pl/nabory/14928-nabor-niekonkurencyjny-nr-feds0201-iz00-53926-dzialanie-21-efektywnosc-energetyczna-w",
+  "fetched_at": "2026-12-24T07:18:17.651Z",
+  "deadline_quote": "Początek 23.10.2026 Koniec 31.12.2026",
+  "number": "FEDS.02.01-IZ.00-539/26",
+  "facts": {
+   "tags": [
+    "energia odnawialna",
+    "efektywność energetyczna"
+   ],
+   "who": [
+    "wskazany"
+   ],
+   "where": [
+    "dolnośląskie"
+   ],
+   "amount": "pula naboru 1 453 552,50 zł",
+   "deadline": "2026-12-31",
+   "criteria": {
+    "intensity_pct": 75
+   }
+  },
+  "applicants": [
+   "wskazany"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "fe-schedules-0659005e3e1d",
+  "title": "PTFE 2.1 Skuteczni beneficjenci",
+  "funder": "Ministerstwo Funduszy i Polityki Regionalnej",
+  "beneficiary": "Centrum Projektów Europejskich Centrum Koordynacji Projektów Środowiskowych Ministerstwo Cyfryzacji Ministerstwo Funduszy i Polityki Regionalnej Urząd Zamówień Publicznych",
+  "amount": null,
+  "deadline": "2027-09-30",
+  "starts_at": "2026-11-01",
+  "url": "https://funduszeeuropejskie.gov.pl/nabory-wnioskow/harmonogramy-naborow-fe/harmonogram-planowanych-naborow-wnioskow-dla-programu-pomoc-techniczna-dla-funduszy-europejskich-202",
+  "source": "Portal Funduszy Europejskich (MFiPR), harmonogram naborów",
+  "status": "open",
+  "source_id": "fe-schedules",
+  "source_url": "https://funduszeeuropejskie.gov.pl/nabory-wnioskow/harmonogramy-naborow-fe/harmonogram-planowanych-naborow-wnioskow-dla-programu-pomoc-techniczna-dla-funduszy-europejskich-202",
+  "fetched_at": "2026-12-24T07:56:35.341Z",
+  "deadline_quote": "Harmonogram!G6 \"Data końcowa\" = 30.09.2027",
+  "applicants": [
+   "wskazany"
+  ],
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": null,
+   "deadline": "2027-09-30",
+   "no_amount": "Nabór jest dla wskazanych urzędów; harmonogram zapowiada kwotę na później."
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "fnp-blueocean",
+  "title": "FNP: Program BlueOcean – program, jakiego nie było",
+  "funder": "Fundacja na rzecz Nauki Polskiej",
+  "beneficiary": "O dofinansowanie mogą ubiegać się badaczki i badacze, którzy: • Są zatrudnieni w polskiej organizacji badawczej. • Będą pełnić funkcję kierownika (PI) w proponowanym projekcie. • W ostatnich 5 latach opublikowali co najmniej dwie publikacje w czasopismach znajdujących się w najwyższych 10% swojej dyscypliny naukowej (90. percentyl lub wyższy w kategoriach Scopus), w których są pierwszym lub ostatnim autorem.",
+  "amount": "na 1 projekt do 350 tys. zł",
+  "amount_quote": "maksymalnej wysokości 350 tys. zł",
+  "deadline": "2027-02-01",
+  "starts_at": "2026-11-05",
+  "url": "https://www.fnp.org.pl/component/fnp_programs/program/blueocean",
+  "source": "Fundacja na rzecz Nauki Polskiej, programy",
+  "status": "open",
+  "source_id": "fnp",
+  "source_url": "https://www.fnp.org.pl/component/fnp_programs/program/blueocean",
+  "fetched_at": "2026-12-24T07:43:47.160Z",
+  "deadline_quote": "naukowe! Wnioski należy składać za pośrednictwem systemu aplikacji online w terminie od 5 listopada 2026 r. do 1 lutego 2027",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "na 1 projekt do 350 tys. zł",
+   "deadline": "2027-02-01"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "foundations-amaltea-2",
+  "title": "AMALTEA: oprogramowanie i roboty do elewacji budynków, nabór dla MŚP",
+  "funder": "Konsorcjum AMALTEA, środki Komisji Europejskiej",
+  "beneficiary": "The call is open to individual SMEs (including start-ups) established in an EU Member State",
+  "amount": "na 1 projekt: oprogramowanie do 100 000 EUR, urządzenie do 200 000 EUR",
+  "amount_quote": "funding: €100 000 (software) – €200 000 (hardware)",
+  "deadline": "2027-01-27",
+  "starts_at": "2026-11-04",
+  "url": "https://amaltea-project.eu/open-call-2/",
+  "source": "Fundacja albo fundusz, strona programu",
+  "status": "open",
+  "source_id": "foundations",
+  "source_url": "https://amaltea-project.eu/open-call-2/",
+  "fetched_at": "2026-12-24T07:51:13.318Z",
+  "deadline_quote": "Applications opened: 4 November 2026, 9:00 (Brussels time) Deadline: 27 January 2027",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "na 1 projekt: oprogramowanie do 100 000 EUR, urządzenie do 200 000 EUR",
+   "deadline": "2027-01-27"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-24",
+  "change": []
+ },
+ {
+  "id": "frse-eks-2027-projekty-wolontariatu-i-projekty-solidarnosci-2027-02-18",
+  "title": "EKS 2027: Projekty wolontariatu i Projekty solidarności (termin 18 lutego 2027)",
+  "funder": "Fundacja Rozwoju Systemu Edukacji (Narodowa Agencja Programów Erasmus+ i EKS)",
+  "beneficiary": "może się ubiegać każdy podmiot publiczny lub prywatny, o charakterze niedochodowym lub dochodowym, lokalny, regionalny, krajowy lub międzynarodowy.",
+  "amount": null,
+  "deadline": "2027-02-18",
+  "url": "https://eks.org.pl/aktualnosc/eks-2027-terminy-naborow-i-przewodnik-po-programie",
+  "source": "FRSE, terminy naborów EKS 2027",
+  "status": "open",
+  "source_id": "frse",
+  "source_url": "https://eks.org.pl/aktualnosc/eks-2027-terminy-naborow-i-przewodnik-po-programie",
+  "fetched_at": "2026-12-24T07:35:41.579Z",
+  "deadline_quote": "18 lutego 2027 r., godz. 12:00",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "projekt solidarności: 630 EUR na każdy miesiąc na prowadzenie projektu; wolontariat według stawek na osobę",
+   "deadline": "2027-02-18"
+  },
+  "applicants": [],
+  "amount_quote": "630 EUR per month",
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "leader-1170555",
+  "title": "LEADER LGD Korona Sądecka: Ochrona dziedzictwa kulturowego lub przyrodniczego polskiej wsi (nabór 1170555)",
+  "funder": "LGD Korona Sądecka",
+  "beneficiary": "organizacje pozarządowe nieprowadzące działalności gospodarczej; instytucje kultury; parafie inne związki wyznaniowe",
+  "amount": "pula naboru 738 158,40 zł; na 1 projekt od 50 000,00 zł do 100 000,00 zł",
+  "amount_quote": "Limit środków przeznaczonych na przyznanie pomocy w ramach naboru wniosków: Limit środków w naborze wniosków wynosi 738 158,40 zł […] Kwota przyznanej pomocy nie może być niższa niż 50 000,00 zł i nie",
+  "deadline": "2027-01-07",
+  "starts_at": "2026-12-03",
+  "url": "https://www.lgdkoronasadecka.pl/portal/nabor-nr-1-170-555",
+  "source": "Ogłoszenie lokalnej grupy działania (LEADER, PS WPR 2023-2027)",
+  "status": "open",
+  "source_id": "leader",
+  "source_url": "https://www.lgdkoronasadecka.pl/portal/nabor-nr-1-170-555",
+  "fetched_at": "2026-12-24T07:38:38.662Z",
+  "deadline_quote": "terminie od 03.12.2026 r. do 07.01.2027 r.",
+  "number": "1170555",
+  "voivodeship": "małopolskie",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": [
+    "małopolskie"
+   ],
+   "amount": "pula naboru 738 158,40 zł; na 1 projekt od 50 000,00 zł do 100 000,00 zł",
+   "deadline": "2027-01-07"
+  },
+  "changed_at": "2026-12-23",
+  "change": [
+   {
+    "field": "amount",
+    "was": "limit środków w naborze 738 158,40 zł"
+   }
+  ]
+ },
+ {
+  "id": "marshals-18135-ogłoszenie-piątego-otwartego-konkursu-ofert--2027-r-pn-„sport-bez-barier-w-łódzkiem”",
+  "title": "Województwo łódzkie: otwarty konkurs ofert pn. „Sport bez barier w Łódzkiem”",
+  "funder": "Samorząd Województwa Łódzkiego",
+  "beneficiary": "organizacji pozarządowych oraz innych podmiotów wymienionych w art. 3 ust. 3 ustawy z dnia 24 kwietnia 2003 r. o działalności pożytku publicznego i o wolontariacie",
+  "amount": "pula naboru 300 000,00 zł",
+  "amount_quote": "Kwota wnioskowanej dotacji: 30 000,00 zł Środki publiczne przeznaczone na realizację zadań w niniejszym konkursie stanowią kwotę 300 000,00 zł.",
+  "deadline": "2026-12-29",
+  "url": "https://bip.lodzkie.pl/ogloszenia/konkursy/otwarte-konkursy-ofert/item/18135-og%C5%82oszenie-pi%C4%85tego-otwartego-konkursu-ofert-na-realizacj%C4%99-zadania-publicznego-wojew%C3%B3dztwa-%C5%82%C3%B3dzkiego-z-zakresu-kultury-fizycznej-w-2027-r-pn-%E2%80%9Esport-bez-barier-w-%C5%82%C3%B3dzkiem%E2%80%9D",
+  "source": "Urzędy marszałkowskie: konkursy ofert i dotacje",
+  "status": "open",
+  "source_id": "marshals",
+  "source_url": "https://bip.lodzkie.pl/ogloszenia/konkursy/otwarte-konkursy-ofert/item/18135-og%C5%82oszenie-pi%C4%85tego-otwartego-konkursu-ofert-na-realizacj%C4%99-zadania-publicznego-wojew%C3%B3dztwa-%C5%82%C3%B3dzkiego-z-zakresu-kultury-fizycznej-w-2027-r-pn-%E2%80%9Esport-bez-barier-w-%C5%82%C3%B3dzkiem%E2%80%9D",
+  "fetched_at": "2026-12-24T08:12:12.310Z",
+  "deadline_quote": "Termin składania ofert: 29.12.2026",
+  "voivodeship": "łódzkie",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": [
+    "łódzkie"
+   ],
+   "amount": "pula naboru 300 000,00 zł",
+   "deadline": "2026-12-29"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "mkidn-badanie-polskich-strat-wojennych-2027",
+  "title": "MKiDN, Programy Ministra 2027: Badanie polskich strat wojennych",
+  "funder": "Ministerstwo Kultury i Dziedzictwa Narodowego",
+  "beneficiary": "z sektora finansów publicznych: • państwowe i samorządowe instytucje kultury; • państwowe uczelnie wyższe oraz ich osoby prawne; spoza sektora finansów publicznych: • organizacje pozarządowe; • kościoły i związki wyznaniowe oraz ich osoby prawne;",
+  "amount": "pula naboru 599 574,00 zł",
+  "deadline": "2027-01-18",
+  "url": "https://www.gov.pl/web/kultura/badanie-polskich-strat-wojennych-2027",
+  "source": "MKiDN, Programy 2027 (gov.pl)",
+  "status": "open",
+  "source_id": "mkidn",
+  "source_url": "https://www.gov.pl/web/kultura/badanie-polskich-strat-wojennych-2027",
+  "fetched_at": "2026-12-24T07:34:27.491Z",
+  "deadline_quote": "Wnioski można składać elektronicznie za pośrednictwem Systemu Obsługi Programów MKiDN https://sopprogramy.mkidn.gov.pl/site/login do 18.01.2027 r.",
+  "amount_quote": "Badanie polskich strat wojennych 250 426,00 zł 599 574,00 zł 150 000,00 zł 1 000 000,00 zł",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 599 574,00 zł; na 1 projekt od 10 000 zł do 300 000 zł",
+   "deadline": "2027-01-18"
+  },
+  "applicants": [
+   "instytucje-kultury",
+   "organizacje-spoleczne",
+   "koscioly",
+   "uczelnie-i-szkoly"
+  ],
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": [
+   {
+    "field": "amount",
+    "was": null
+   }
+  ]
+ },
+ {
+  "id": "mrpips-aktywny-dzienny-opiekun-w-gminie-2028",
+  "title": "MRPiPS: Aktywny dzienny opiekun w gminie 2027",
+  "funder": "Ministerstwo Rodziny, Pracy i Polityki Społecznej",
+  "beneficiary": "gminy, które utworzyły miejsca w edycjach 2024–2026",
+  "amount": "pula naboru 2 mln zł",
+  "amount_quote": "Na Program przeznaczono w 2027 r. kwotę 2 mln zł ze środków Funduszu Pracy.",
+  "deadline": "2026-12-31",
+  "url": "https://www.gov.pl/web/rodzina/aktywny-dzienny-opiekun-w-gminie-2028",
+  "source": "MRPiPS, programy i konkursy (gov.pl)",
+  "status": "open",
+  "source_id": "mrpips",
+  "source_url": "https://www.gov.pl/web/rodzina/aktywny-dzienny-opiekun-w-gminie-2028",
+  "fetched_at": "2026-12-24T07:38:04.110Z",
+  "deadline_quote": "Termin składania wniosków: od dnia ogłoszenia do dnia 31 grudnia 2026",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 2 mln zł",
+   "deadline": "2026-12-31",
+   "criteria": {
+    "intensity_pct": 100
+   }
+  },
+  "applicants": [
+   "gminy-i-powiaty"
+  ],
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "msit-konkurs-programu-abc-ruchu-plywam-na-lata-2027-2029--na-rok-2027",
+  "title": "MSiT: Ruszył Program ABC RUCHU pływam. Można składać wnioski",
+  "funder": "Ministerstwo Sportu i Turystyki",
+  "beneficiary": "Wnioski mogą składać kluby, stowarzyszenia, fundacje i jednostki samorządu terytorialnego.",
+  "amount": "pula naboru 22 800 000 zł",
+  "amount_quote": "Budżet wynosi 22 800 000 zł.",
+  "deadline": "2027-01-15",
+  "url": "https://www.gov.pl/web/sport/konkurs-programu-abc-ruchu-plywam-na-lata-2027-2029--na-rok-2027",
+  "source": "Ministerstwo Sportu i Turystyki, aktualności (gov.pl)",
+  "status": "open",
+  "source_id": "msit",
+  "source_url": "https://www.gov.pl/web/sport/konkurs-programu-abc-ruchu-plywam-na-lata-2027-2029--na-rok-2027",
+  "fetched_at": "2026-12-24T07:35:46.714Z",
+  "deadline_quote": "Termin upływa 15 stycznia 2027 roku o godz. 16:15.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 22 800 000 zł",
+   "deadline": "2027-01-15"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "national-offices-fundusz-koscielny-2027",
+  "title": "MSWiA: Fundusz Kościelny 2027, remont zabytkowego kościoła i pomoc charytatywna",
+  "funder": "Ministerstwo Spraw Wewnętrznych i Administracji",
+  "beneficiary": "kościelne osoby prawne będą mogły ubiegać się o przyznanie dotacji z Funduszu Kościelnego na realizację w 2027 r",
+  "amount": "na 1 projekt do 300 000 zł",
+  "amount_quote": "maksymalna kwota udzielonej dotacji z Funduszu Kościelnego w roku 2027 będzie wynosić 300.000,00 zł",
+  "deadline": "2026-12-31",
+  "url": "https://www.gov.pl/web/mswia/fundusz-koscielny",
+  "source": "Instytucje krajowe, strona programu",
+  "status": "open",
+  "source_id": "national-offices",
+  "source_url": "https://www.gov.pl/web/mswia/fundusz-koscielny",
+  "fetched_at": "2026-12-24T08:00:49.256Z",
+  "deadline_quote": "przeprowadzenie naboru wniosków w terminie do 31 grudnia 2026 roku",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "na 1 projekt do 300 000 zł",
+   "deadline": "2026-12-31"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-24",
+  "change": []
+ },
+ {
+  "id": "nawa-nawa-preludium-bis-2-5-2022-01-03-4",
+  "title": "NAWA PRELUDIUM BIS 4",
+  "funder": "Narodowa Agencja Wymiany Akademickiej",
+  "beneficiary": "O udział w Programie może ubiegać się doktorant",
+  "amount": null,
+  "deadline": "2027-12-10",
+  "starts_at": "2022-01-03",
+  "url": "https://nawa.gov.pl/trwajace-2/nawa-preludium-bis-2-5",
+  "source": "NAWA, nabory trwające (BIP)",
+  "status": "open",
+  "source_id": "nawa",
+  "source_url": "https://nawa.gov.pl/trwajace-2/nawa-preludium-bis-2-5",
+  "fetched_at": "2026-12-24T07:34:17.011Z",
+  "deadline_quote": "NAWA PRELUDIUM BIS 4 - nabór do 10 grudnia 2027 roku",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "stypendium 3 750 zł na miesiąc",
+   "deadline": "2027-12-10"
+  },
+  "applicants": [
+   "osoby-prywatne"
+  ],
+  "amount_quote": "Stypendium w wysokości 3 750 zł na każdy miesiąc pobytu Stypendysty w zagranicznym Ośrodku goszczącym",
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "ncbr-era4health-konkurs-iics4all-jtc9-2027",
+  "title": "NCBR: ERA4Health - konkurs IICS4all (JTC9 2027)",
+  "funder": "Narodowe Centrum Badań i Rozwoju",
+  "beneficiary": "Jednostka naukowa, Uczelnia",
+  "amount": "pula naboru 2 840 000 euro",
+  "amount_quote": "Budżet: 2 840 000 euro",
+  "deadline": "2027-01-14",
+  "starts_at": "2026-10-27",
+  "url": "https://www.gov.pl/web/ncbr/era4health--konkurs-iics4all-jtc9-2027",
+  "source": "NCBR, platforma konkursowa (gov.pl)",
+  "status": "open",
+  "source_id": "ncbr",
+  "source_url": "https://www.gov.pl/web/ncbr/era4health--konkurs-iics4all-jtc9-2027",
+  "fetched_at": "2026-12-24T07:33:52.071Z",
+  "deadline_quote": "Zakończenie naboru wniosków wstępnych: 14 stycznia 2027 r.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 2 840 000 euro",
+   "deadline": "2027-01-14"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": []
+ },
+ {
+  "id": "nck-rusza-nabor-wnioskow-o-dofinansowanie-w-ramach-programu-dom-kultury-edycja-2027",
+  "title": "NCK: Dom Kultury+, edycja 2027",
+  "funder": "Narodowe Centrum Kultury",
+  "beneficiary": "Program Dom Kultury+ Edycja 2027 skierowany jest do domów kultury, które gotowe są prowadzić nowatorskie działania animacyjne projektowane w oparciu o przeprowadzoną wcześniej diagnozę i poddane ewaluacji, a ukierunkowane na bezpośrednią i bliską współpracę z przedstawicielami społeczności lokalnej.",
+  "amount": null,
+  "deadline": "2027-01-12",
+  "url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/dom-kultury/aktualnosci/rusza-nabor-wnioskow-o-dofinansowanie-w-ramach-programu-dom-kultury-edycja-2027",
+  "source": "Narodowe Centrum Kultury, dotacje",
+  "status": "open",
+  "source_id": "nck",
+  "source_url": "https://nck.pl/dotacje-i-stypendia/dotacje/programy-dotacyjne-nck/dom-kultury/aktualnosci/rusza-nabor-wnioskow-o-dofinansowanie-w-ramach-programu-dom-kultury-edycja-2027",
+  "fetched_at": "2026-12-24T07:37:39.469Z",
+  "deadline_quote": "Nabór wniosków trwa do 12 stycznia 2027 roku do godziny 23:59.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "Zadanie I: do 10 000 zł i 30 000 zł (dwie części), Zadanie II: do 50 000 zł",
+   "deadline": "2027-01-12"
+  },
+  "amount_quote": "Maksymalny procentowy udział Maksymalna kwota dofinansowania w budżecie dofinansowania zadania Część I 10 000,00 zł do 100% Zadanie I* Część II 30 000,00 zł do 95% Zadanie II 50 000,00 zł do 95%",
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "ncn-ohamr2027",
+  "title": "NCN OH AMR 2027: konkurs na finansowanie badań naukowych",
+  "funder": "Narodowe Centrum Nauki",
+  "beneficiary": "Wnioski w konkursie mogą złożyć następujące podmioty określone w ustawie o Narodowym Centrum Nauki (NCN): uczelnia; federacja podmiotów systemu szkolnictwa wyższego i nauki; instytut naukowy PAN, działający na podstawie ustawy z dnia 30 kwietnia 2010 r. o Polskiej Akademii Nauk (Dz",
+  "amount": "pula naboru 1 000 000 EUR",
+  "amount_quote": "NCN dla wszystkich polskich zespołów badawczych wyłonionych w konkursie wynosi 1 000 000 EUR",
+  "deadline": "2027-02-01",
+  "url": "https://ncn.gov.pl/ogloszenia/konkursy/ohamr2027",
+  "source": "NCN, otwarte konkursy",
+  "status": "open",
+  "source_id": "ncn",
+  "source_url": "https://ncn.gov.pl/ogloszenia/konkursy/ohamr2027",
+  "fetched_at": "2026-12-24T07:33:58.184Z",
+  "deadline_quote": "Otwarte konkursy: OH AMR 2027, termin 2027-02-01",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 1 000 000 EUR",
+   "deadline": "2027-02-01"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": [
+   {
+    "field": "amount",
+    "was": null
+   }
+  ]
+ },
+ {
+  "id": "nfosigw-0-1-18-nc-ur-0-1-2026-mikroretencja-2026",
+  "title": "NFOŚiGW 0.1 Mikroretencja",
+  "funder": "Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej",
+  "beneficiary": "Dofinansowanie mogą uzyskać osoby fizyczne będące właścicielami, współwłaścicielami lub użytkownikami wieczystymi nieruchomości z budynkiem mieszkalnym jednorodzinnym (grantobiorca zobowiązany jest do złożenia oświadczenia potwierdzającego oddanie budynku do użytkowania).",
+  "amount": null,
+  "deadline": "2027-12-31",
+  "starts_at": "2026-06-22",
+  "url": "https://www.gov.pl/web/nfosigw/mikroretencja",
+  "source": "NFOŚiGW, harmonogram naborów (gov.pl)",
+  "status": "open",
+  "source_id": "nfosigw",
+  "source_url": "https://www.gov.pl/web/nfosigw/mikroretencja",
+  "fetched_at": "2026-12-24T07:24:56.353Z",
+  "deadline_quote": "Planowana data zakończenia naboru wniosków: 2027-12-31 (18/NC/UR/0.1/2026/Mikroretencja 2026)",
+  "facts": {
+   "tags": [
+    "woda"
+   ],
+   "who": [
+    "osoba_fizyczna"
+   ],
+   "where": null,
+   "amount": "na 1 projekt do 8 000 zł",
+   "deadline": "2027-12-31"
+  },
+  "amount_quote": "dofinansowanie do 8 000 zł",
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "nfosigw-programs-czyste-powietrze",
+  "title": "Czyste Powietrze (NFOŚiGW i WFOŚiGW): wymiana źródła ciepła i termomodernizacja domu jednorodzinnego",
+  "funder": "Narodowy Fundusz Ochrony Środowiska i Gospodarki Wodnej",
+  "beneficiary": "osoby fizyczne , które są minimum 3 lata właścicielami lub współwłaścicielami budynku mieszkalnego jednorodzinnego lub wydzielonego w budynku jednorodzinnym lokalu mieszkalnego z wyodrębnioną księgą wieczystą",
+  "amount": "do 170,1 tys. zł na poziomie najwyższym, do 119,07 tys. zł na podwyższonym, do 68,04 tys. zł na podstawowym",
+  "amount_quote": "Powyżej 140 [kWh/m²/rok] 68 040 zł 119 070 zł 170 100 zł",
+  "deadline": "2030-06-30",
+  "starts_at": "2026-07-20",
+  "url": "https://czystepowietrze.gov.pl/wez-dofinansowanie",
+  "source": "Strona programu NFOŚiGW",
+  "status": "open",
+  "source_id": "nfosigw-programs",
+  "source_url": "https://czystepowietrze.gov.pl/wez-dofinansowanie",
+  "fetched_at": "2026-12-24T07:24:43.544Z",
+  "deadline_quote": "Planowana data zakończenia naboru wniosków: 2030-06-30 (19/NC/OA/2.2/2026/CP)",
+  "facts": {
+   "tags": [
+    "dom jednorodzinny",
+    "wymiana pieca",
+    "kocioł",
+    "ocieplenie",
+    "termomodernizacja",
+    "okna",
+    "drzwi",
+    "pompa ciepła",
+    "efektywność energetyczna"
+   ],
+   "who": [
+    "osoba_fizyczna"
+   ],
+   "where": null,
+   "amount": "do 170,1 tys. zł na poziomie najwyższym, do 119,07 tys. zł na podwyższonym, do 68,04 tys. zł na podstawowym",
+   "deadline": "2030-06-30"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": [
+   {
+    "field": "deadline",
+    "was": null
+   }
+  ]
+ },
+ {
+  "id": "nimit-dyrygent-rezydent-startuje-nabor-wnioskow-na-sezon-artystyczny-2027-28",
+  "title": "NIMiT: Dyrygent – rezydent. Startuje nabór wniosków na sezon artystyczny 2027/28",
+  "funder": "Narodowy Instytut Muzyki i Tańca",
+  "beneficiary": "Program adresowany jest do dyrygentów i instytucji koncertowych w Polsce.",
+  "amount": "pula naboru 180 000,00 zł",
+  "amount_quote": "Budżet programu w edycji 2027/2028 wynosi 180 000,00 zł.",
+  "deadline": "2027-01-22",
+  "url": "https://nimit.pl/aktualnosci/dyrygent-rezydent-startuje-nabor-wnioskow-na-sezon-artystyczny-2027-28/",
+  "source": "Narodowy Instytut Muzyki i Tańca, aktualności",
+  "status": "open",
+  "source_id": "nimit",
+  "source_url": "https://nimit.pl/aktualnosci/dyrygent-rezydent-startuje-nabor-wnioskow-na-sezon-artystyczny-2027-28/",
+  "fetched_at": "2026-12-24T07:37:45.843Z",
+  "deadline_quote": "Termin nadsyłania zgłoszeń upływa 22 stycznia 2027 roku.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 180 000,00 zł",
+   "deadline": "2027-01-22"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "niw-fundusz-mlodziezowy-edycja-2027-2027-01-25",
+  "title": "NIW-CRSO: Fundusz Młodzieżowy, edycja 2027",
+  "funder": "Narodowy Instytut Wolności – Centrum Rozwoju Społeczeństwa Obywatelskiego",
+  "beneficiary": "Program jest adresowany do sektora młodzieżowego, obejmującego organizacje pozarządowe w rozumieniu art. 3 ust. 2",
+  "amount": "pula naboru 14 000 000 zł",
+  "amount_quote": "Wysokość środków publicznych przeznaczonych na realizację konkursu Środki przeznaczone na realizację Konkursu w edycji 2027 r. wynoszą 14 000 000 zł.",
+  "deadline": "2027-01-25",
+  "starts_at": "2026-12-11",
+  "url": "https://niw.gov.pl/nasze-programy/fundusz-mlodziezowy/edycja-2027/nabor-wnioskow/",
+  "source": "NIW-CRSO, nabory wniosków",
+  "status": "open",
+  "source_id": "niw",
+  "source_url": "https://niw.gov.pl/nasze-programy/fundusz-mlodziezowy/edycja-2027/nabor-wnioskow/",
+  "fetched_at": "2026-12-24T07:36:14.783Z",
+  "deadline_quote": "Terminy składania wniosków Termin składania wniosków na realizację zadań publicznych przypada: od 11 grudnia 2026 r. od godziny 12:00 r. do 25 stycznia 2027 r. do godziny 18:00. 8.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 14 000 000 zł",
+   "deadline": "2027-01-25"
+  },
+  "applicants": [
+   "organizacje-spoleczne"
+  ],
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "paih-pmt-5n-2027",
+  "title": "PAIH, Polskie Mosty Technologiczne, nabór 5N/2027 (rynki: Maroko, USA, Wielka Brytania, Zjednoczone Emiraty Arabskie)",
+  "funder": "Polska Agencja Inwestycji i Handlu",
+  "beneficiary": "wspieramy polskie mikro, małe i średnie przedsiębiorstwa (MŚP) w ekspansji na wybrane rynki pozaunijne.",
+  "amount": null,
+  "deadline": "2027-02-26",
+  "starts_at": "2027-01-14",
+  "url": "https://pmt.paih.gov.pl/o-projekcie/nabory-i-dokumentacja/nabory-2027/",
+  "source": "PAIH, Polskie Mosty Technologiczne, nabory",
+  "status": "planned",
+  "source_id": "paih",
+  "source_url": "https://pmt.paih.gov.pl/o-projekcie/nabory-i-dokumentacja/nabory-2027/",
+  "fetched_at": "2026-12-24T07:38:18.100Z",
+  "deadline_quote": "Nabór 5N/2027: Zakończenie przyjmowania wniosków: 26.02.2027",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "do 180 tys. zł na firmę (w tym do 150 tys. zł refundacji)",
+   "deadline": "2027-02-26"
+  },
+  "applicants": [
+   "firmy"
+  ],
+  "amount_quote": "Przedsiębiorcy mogą uzyskać wsparcie o łącznej wartości do 180 tys. zł w ramach pomocy de minimis",
+  "changed_at": null
+ },
+ {
+  "id": "pfron-program-wyrownywania-roznic-miedzy-regionami-iii-w-2027-roku",
+  "title": "PFRON: „Program wyrównywania różnic między regionami III” w 2027 roku",
+  "funder": "Państwowy Fundusz Rehabilitacji Osób Niepełnosprawnych",
+  "beneficiary": "powiaty (obszary B–H) do 2 marca 2027 r.; zarządcy budynków, gminy, organizacje i uczelnie (obszary A i E) przez cały rok",
+  "amount": null,
+  "deadline": "2027-03-02",
+  "starts_at": "2026-12-01",
+  "url": "https://www.pfron.org.pl/aktualnosci/szczegoly-aktualnosci/news/program-wyrownywania-roznic-miedzy-regionami-iii-w-2027-roku/",
+  "source": "PFRON, aktualności",
+  "status": "open",
+  "source_id": "pfron",
+  "source_url": "https://www.pfron.org.pl/aktualnosci/szczegoly-aktualnosci/news/program-wyrownywania-roznic-miedzy-regionami-iii-w-2027-roku/",
+  "fetched_at": "2026-12-24T07:37:27.131Z",
+  "deadline_quote": "Wnioski i wystąpienia samorządów powiatowych dotyczące obszarów B, C, D, F, G i H programu przyjmowane będą w Oddziałach PFRON w terminie od 1 grudnia 2026 roku do 2 marca 2027 roku.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "na 1 projekt do 219 500 zł (budynek mieszkalny), do 196 000 zł (urząd, szkoła) albo do 390 500 zł (autobus)",
+   "deadline": "2027-03-02"
+  },
+  "applicants": [
+   "gminy-i-powiaty",
+   "organizacje-spoleczne",
+   "uczelnie-i-szkoly"
+  ],
+  "amount_quote": "obszar A – do 219.500,00 zł na jeden projekt […] obszar B – do 196.000,00 zł na likwidację barier w urzędach […] 390.500,00 zł dla autobusów",
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "pup-calls-leczna-nabor-wnioskow-w-ramach-projektu-aktywizacja-zawodowa-dla-osob-bezrobotnych-w-powiecie-leczynskim-iv-realizowany-w-ramach-programu-fundusze-europejskie-dla-lubelskiego-wspolfinansowany-ze-srodkow-europejskiego-funduszu-spolecznego-plus-1",
+  "title": "Nabór wniosków w ramach projektu „Aktywizacja zawodowa dla osób bezrobotnych w powiecie łęczyńskim (IV)” realizowany w ramach programu Fundusze Europejskie dla Lubelskiego współfinansowany ze środków Europejskiego Funduszu Społecznego Plus",
+  "funder": "Powiatowy Urząd Pracy w Łęcznej",
+  "beneficiary": null,
+  "amount": null,
+  "deadline": "2026-12-31",
+  "url": "https://leczna.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-w-ramach-projektu-aktywizacja-zawodowa-dla-osob-bezrobotnych-w-powiecie-leczynskim-iv-realizowany-w-ramach-programu-fundusze-europejskie-dla-lubelskiego-wspolfinansowany-ze-srodkow-europejskiego-funduszu-spolecznego-plus-1?p_r_p_assetEntryId=72122639",
+  "source": "Powiatowy Urząd Pracy w Łęcznej (praca.gov.pl)",
+  "status": "open",
+  "source_id": "pup-calls",
+  "source_url": "https://leczna.praca.gov.pl/rynek-pracy/aktualnosci/-/asset_publisher/8VCc6CLiHUaO/content/nabor-wnioskow-w-ramach-projektu-aktywizacja-zawodowa-dla-osob-bezrobotnych-w-powiecie-leczynskim-iv-realizowany-w-ramach-programu-fundusze-europejskie-dla-lubelskiego-wspolfinansowany-ze-srodkow-europejskiego-funduszu-spolecznego-plus-1?p_r_p_assetEntryId=72122639",
+  "fetched_at": "2026-12-24T07:27:58.442Z",
+  "deadline_quote": "godz. 07:00 do 31.12.2026r. godz. 12:00",
+  "starts_at": null,
+  "open_ended_quote": null,
+  "closing_notice_url": null,
+  "published_at": "2026-12-23",
+  "kind": "inne",
+  "voivodeship": "lubelskie",
+  "county": "łęczyński",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": [
+    "lubelskie"
+   ],
+   "amount": null,
+   "deadline": "2026-12-31"
+  },
+  "changed_at": "2026-12-24",
+  "change": []
+ },
+ {
+  "id": "senior-ogloszenie-o-konkursie-priorytet-i---asy-2027-2028",
+  "title": "Polityka senioralna: Ogłoszenie o konkursie Priorytet I - ASY 2027-2028",
+  "funder": "Pełnomocnik Rządu do spraw Polityki Senioralnej",
+  "beneficiary": "Uprawnionymi do złożenia Oferty w ramach Konkursu, są organizacje pozarządowe, w rozumieniu art. 3 ust. 2 ustawy o działalności pożytku publicznego i o wolontariacie, oraz podmioty wskazane w art. 3 ust. 3",
+  "amount": "pula naboru 5 mln zł",
+  "amount_quote": "Budżet Priorytetu I Programu na lata 2026-2030 wynosi 25 mln , tj. 5 mln zł rocznie.",
+  "deadline": "2027-01-12",
+  "starts_at": "2026-12-18",
+  "url": "https://www.gov.pl/web/senior/ogloszenie-o-konkursie-priorytet-i---asy-2027-2028",
+  "source": "Polityka senioralna, ogłoszenia o konkursach (gov.pl)",
+  "status": "open",
+  "source_id": "senior",
+  "source_url": "https://www.gov.pl/web/senior/ogloszenie-o-konkursie-priorytet-i---asy-2027-2028",
+  "fetched_at": "2026-12-24T07:37:19.038Z",
+  "deadline_quote": "Termin składania ofert Termin składania ofert: od dnia następującego po dniu Ogłoszenia otwartego konkursu ofert, tj. 18 grudnia 2026 r. do 12 stycznia 2027 r.",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "pula naboru 5 mln zł; w kwocie od 100 000 zł do 250 000 zł na każdy rok realizacji zadania",
+   "deadline": "2027-01-12"
+  },
+  "applicants": [
+   "organizacje-spoleczne"
+  ],
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "visegrad-strategic-grants-apply",
+  "title": "Międzynarodowy Fundusz Wyszehradzki: Strategic Grants",
+  "funder": "Międzynarodowy Fundusz Wyszehradzki",
+  "beneficiary": "niepaństwowe osoby prawne z partnerami z czterech krajów V4; nie osoby fizyczne i nie firmy prywatne",
+  "amount": null,
+  "deadline": "2027-02-01",
+  "starts_at": "2027-01-01",
+  "url": "https://www.visegradfund.org/strategic-grants-apply",
+  "source": "Międzynarodowy Fundusz Wyszehradzki, granty",
+  "status": "planned",
+  "source_id": "visegrad",
+  "source_url": "https://www.visegradfund.org/strategic-grants-apply",
+  "fetched_at": "2026-12-24T07:43:38.710Z",
+  "deadline_quote": "Feb 1, 2027 at 12:00 PM : Final application deadline",
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": null,
+   "amount": "do 100 % budżetu projektu (w tym do 15 % na koszty ogólne)",
+   "deadline": "2027-02-01",
+   "criteria": {
+    "intensity_pct": 100
+   }
+  },
+  "amount_quote": "Grants cover up to 100% of project budget with 15% for overheads",
+  "applicants": [
+   "organizacje-spoleczne",
+   "gminy-i-powiaty",
+   "uczelnie-i-szkoly",
+   "instytucje-kultury"
+  ],
+  "changed_at": null
+ },
+ {
+  "id": "wfosigw-kujawsko-pomorskie-mikroretencja-2026-ciagly",
+  "title": "WFOŚiGW w Toruniu: Mikroretencja - 2026",
+  "funder": "Wojewódzki Fundusz Ochrony Środowiska i Gospodarki Wodnej w Toruniu",
+  "beneficiary": "Projekt Grantowy skierowany jest do osób fizycznych będących właścicielami, współwłaścicielami lub użytkownikami wieczystymi nieruchomości zabudowanych budynkami mieszkalnymi jednorodzinnymi, położonych na terenie województwa kujawsko-pomorskiego.",
+  "amount": "na 1 projekt do 8 000 zł",
+  "amount_quote": "nie więcej niż 8 000 zł",
+  "deadline": "2027-12-31",
+  "url": "https://wfosigw.torun.pl/strona/serwis-beneficjenta-nasze-programy/1489-mikroretencja-2026",
+  "source": "WFOŚiGW w Toruniu, ogłoszenia o naborach",
+  "status": "open",
+  "source_id": "wfosigw",
+  "source_url": "https://wfosigw.torun.pl/strona/serwis-beneficjenta-nasze-programy/1489-mikroretencja-2026",
+  "fetched_at": "2026-12-24T07:39:58.021Z",
+  "deadline_quote": "Nabór wniosków rozpocznie się 22 czerwca 2026 r. i będzie prowadzony w trybie ciągłym do czasu wyczerpania dostępnych środków finansowych, jednak nie dłużej niż do dnia 31 grudnia 2027 r.",
+  "voivodeships": [
+   "kujawsko-pomorskie"
+  ],
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": [
+    "kujawsko-pomorskie"
+   ],
+   "amount": "na 1 projekt do 8 000 zł",
+   "deadline": "2027-12-31",
+   "criteria": {
+    "intensity_pct": 90
+   }
+  },
+  "applicants": [
+   "osoby-prywatne"
+  ],
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-23",
+  "change": [
+   {
+    "field": "deadline",
+    "was": null
+   }
+  ]
+ },
+ {
+  "id": "wod2021-fedr-03-01-iw-09-009-26",
+  "title": "FE dla Rybactwa FEDR.03.01-IW.09-009/26 Realizacja LSR i współpraca",
+  "funder": "Stowarzyszenie Wdzydzko-Charzykowska Lokalna Grupa Rybacka \"Morénka\"",
+  "beneficiary": "Jednostki Samorządu Terytorialnego; Jednostki organizacyjne działające w imieniu jednostek samorządu terytorialnego",
+  "amount": "pula naboru 1 135 079,00 zł",
+  "amount_quote": "\"budget\":{\"inTotal\":{\"amount\":1135079,\"currency\":\"PLN\"}}",
+  "deadline": "2026-12-31",
+  "starts_at": "2026-12-10",
+  "url": "https://wod.cst2021.gov.pl/callForProposals/proposal/8820f682-6ee8-4b11-b26a-3499c14ba20a",
+  "source": "WOD2021, system wniosków Funduszy Europejskich",
+  "status": "open",
+  "source_id": "wod2021",
+  "source_url": "https://wod.cst2021.gov.pl/callForProposals/proposal/8820f682-6ee8-4b11-b26a-3499c14ba20a",
+  "fetched_at": "2026-12-24T07:16:45.033Z",
+  "deadline_quote": "Data zakończenia: 2026-12-31 23:59 (nabór FEDR.03.01-IW.09-009/26)",
+  "number": "FEDR.03.01-IW.09-009/26",
+  "closes_at": "23:59",
+  "voivodeships": [
+   "pomorskie"
+  ],
+  "facts": {
+   "tags": [],
+   "who": [],
+   "where": [
+    "pomorskie"
+   ],
+   "amount": "pula naboru 1 135 079,00 zł",
+   "deadline": "2026-12-31"
+  },
+  "support": [
+   "dotacja"
+  ],
+  "changed_at": "2026-12-22",
+  "change": []
+ }
+]
